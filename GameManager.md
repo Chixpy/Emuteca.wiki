@@ -8,9 +8,9 @@ dichos juegos
 Inicialmente está divido en tres partes diferentes:
 ![http://code.google.com/p/emuteca/source/browse/wiki/images/0_7/GameManager%200_7_0.png](http://code.google.com/p/emuteca/source/browse/wiki/images/0_7/GameManager%200_7_0.png)
 
-# En la parte izquierda se encuentra la imagen y el texto de información del sistema y el emulador, y el editor de los datos básicos del juego o grupo seleccionado en sus respectivas pestañas.
-# En la parte central se encuentra la propia lista de juegos en sí, así como el la barra de herramientas, dónde se encuentra el menú principal; además de los campos para seleccionar sistema y realizar búsquedas.
-# En la parte derecha se encuentra dividido en tres pestañas: en la primera se encuentran las imágenes y textos asociados al juego seleccionado; en la segunda, todos los archivos encontrados que guardan relación con el juego seleccionado; y en la tercera, otro editor con otra información sobre la versión del juego.
+  * En la parte izquierda se encuentra la imagen y el texto de información del sistema y el emulador, y el editor de los datos básicos del juego o grupo seleccionado en sus respectivas pestañas.
+  * En la parte central se encuentra la propia lista de juegos en sí, así como el la barra de herramientas, dónde se encuentra el menú principal; además de los campos para seleccionar sistema y realizar búsquedas.
+  * En la parte derecha se encuentra dividido en tres pestañas: en la primera se encuentran las imágenes y textos asociados al juego seleccionado; en la segunda, todos los archivos encontrados que guardan relación con el juego seleccionado; y en la tercera, otro editor con otra información sobre la versión del juego.
 
 Aunque no sea visible, hay splitters para redimensionar las distintas zonas
 (aunque todavía no se guarda entre sesiones).
