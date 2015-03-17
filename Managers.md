@@ -1,7 +1,7 @@
 Trabajando en la ayuda... :P
 
 # Gestor de juegos #
-> _Puedes ver información más detallada [en su página correspondiente](GameManager.md)_
+> _Puedes ver información más detallada [en su página correspondiente](GameManager)_
 
 Se trata de la página principal de Emuteca. Con el se puede ver la lista de
 videojuegos, sus ficheros asignados y sus propiedades. También se puede editar
@@ -14,7 +14,7 @@ así como del emulador usado por el sistema.
 ![http://wiki.emuteca.googlecode.com/git/images/0_7/GameManager%200_7_0_49.png](http://wiki.emuteca.googlecode.com/git/images/0_7/GameManager%200_7_0_49.png)
 
 # Gestor de sistemas #
-> _Puedes ver información más detallada [en su página correspondiente](SystemManager.md)_
+> _Puedes ver información más detallada [en su página correspondiente](SystemManager)_
 
 ![http://wiki.emuteca.googlecode.com/git/images/0_7/SystemManager%200_7_0_49.png](http://wiki.emuteca.googlecode.com/git/images/0_7/SystemManager%200_7_0_49.png)
 
@@ -24,7 +24,7 @@ se encuentran las imágenes, textos, vídeos, música y otros ficheros de los
 videojuegos (así como definir su modo de búsqueda).
 
 # Gestor de emuladores #
-> _Puedes ver información más detallada [en su página correspondiente](EmulatorManager.md)_
+> _Puedes ver información más detallada [en su página correspondiente](EmulatorManager)_
 
 ![http://wiki.emuteca.googlecode.com/git/images/0_7/EmulatorManager%200_7_0_49.png](http://wiki.emuteca.googlecode.com/git/images/0_7/EmulatorManager%200_7_0_49.png)
 
@@ -33,7 +33,7 @@ los diferentes datos de los distintos emuladores, así como los parámetros de
 la línea de comandos.
 
 # Gestor multimedia #
-> _Puedes ver información más detallada [en su página correspondiente](MediaManager.md)_
+> _Puedes ver información más detallada [en su página correspondiente](MediaManager)_
 
 ![http://wiki.emuteca.googlecode.com/git/images/0_7/MediaManager%200_7_0_49.png](http://wiki.emuteca.googlecode.com/git/images/0_7/MediaManager%200_7_0_49.png)
 
@@ -41,7 +41,7 @@ Con el Gestor Multimedia se pueden asignar (mejor dicho, renombrar) ficheros
 para que sean usados por los distintos juegos o grupos.
 
 # Gestor de Scripts #
-> _Puedes ver información más detallada [en su página correspondiente](ScriptManager.md)_
+> _Puedes ver información más detallada [en su página correspondiente](ScriptManager)_
 
 ![http://wiki.emuteca.googlecode.com/git/images/0_7/ScriptManager%200_7_0_49.png](http://wiki.emuteca.googlecode.com/git/images/0_7/ScriptManager%200_7_0_49.png)
 
