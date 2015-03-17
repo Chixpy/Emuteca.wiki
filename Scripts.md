@@ -28,7 +28,7 @@ Pues exactamente igual que programar en Pascal "real", posiblemente esté algo
 limitado pero esencialmente es igual.
 
 Entre los intérpretes de Pascal Script existente, se ha elegido
-[Script de RemObjects](Pascal.md) por funcionar con Lazarus (además de Delphi) y
+Pascal Script de RemObjects por funcionar con Lazarus (además de Delphi) y
 además ser gratis.
 
 Según la propia documentación de Pascal Script soporta las siguientes
@@ -167,7 +167,7 @@ Clase que representa un juego en si mismo.
 
 
 Para ver las propiedades y métodos de la clase cGameGroup diríjase a
-[su página correspondiente (cGame)](cGame.md).
+[su página correspondiente (cGame)](cGame).
 
 #### cGameGroup ####
 **type cGameGroup = class ...**
@@ -176,7 +176,7 @@ Clase que representa un grupo o familia de juegos. Nota: Solo representa al
 grupo y sus datos, y no "contiene" los juegos que pertenecen a dicho grupo.
 
 Para ver las propiedades y métodos de la clase cGameGroup diríjase a
-[su página correspondiente (cGameGroup)](cGameGroup.md).
+[su página correspondiente (cGameGroup)](cGameGroup).
 
 ### Variables ###
 
@@ -190,7 +190,7 @@ Independientemente del tipo de script, esta variable esta definida y asignada
 al gestor real dentro de Emuteca de forma directa y sin ningún tipo de control.
 
 Para ver las propiedades y métodos de la clase cGameManager diríjase a
-[su página correspondiente](cGameManager.md).
+[su página correspondiente](cGameManager).
 
 ### Funciones ###
 #### WriteLn ####
