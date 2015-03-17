@@ -15,9 +15,9 @@ Aunque nada mejor que una captura de pantalla para verlo de forma rápida
 
 # Tabla de contenidos #
 
-  * [Manual de usuario](Manual.md)
-  * [Galería de imágenes](Screenshots.md)
-  * [Lista de cambios del programa](ChangeList.md)
-  * [Herramientas necesarias para la compilación](Building.md)
-  * [Preguntas frecuentes](FAQ.md)
-  * [Cosas por hacer](ToDo.md)
+  * [Manual de usuario](Manual)
+  * [Galería de imágenes](Screenshots)
+  * [Lista de cambios del programa](ChangeList)
+  * [Herramientas necesarias para la compilación](Building)
+  * [Preguntas frecuentes](FAQ)
+  * [Cosas por hacer](ToDo)
