@@ -1,4 +1,4 @@
-  * [Inicio](MainPage)
+  * [Inicio](Home)
   * [Manual de usuario](Manual)
     * [Instalación](Instalation)
     * [Primeros pasos para usar Emuteca](FirstSteps)
