@@ -6,6 +6,7 @@
     * [Las ventanas de los gestores y sus elementos](Managers)
     * [Ejemplos de configuración](SystemExamples)
   * [Preguntas frecuentes](FAQ)
+  * [Problemas](Problems)
   * [Lista de cambios](ChangeList)
   * [Galería de imágenes](Screenshots)
   * [Cosas por hacer](ToDo)
