@@ -8,9 +8,12 @@ Ehh... Seguro que el ordenador con el que lo piensas usar usar es mucho mejor
 que el ordenador con el que lo estoy desarrollando XD XD XD.
 
 Veamos, así a ojo:
-  * **Win XP/Vista/7** (95/98/ME/NT/7 no probados pero no debería haber problemas, con Wine se ejecuta pero no he probado nada más).
-  * **Procesador: Pentium III** (y no me extrañaría que funcionara en un 386), aunque algunas operaciones en sistemas con más de 10.000 juegos y 1.500 familas tardan un rato en un incluso en un procesador de 2GHz. Y a la hora de descomprimir algo de un archivo comprimido de 300 megas o más también tarda un ratillo.
-  * **RAM**: unos 8 MiB + Iconos + Imágenes + Textos del juego seleccionado... = **~64MiB**. Para lo que se necesita RAM de verdad (+1 GiB) es para la compresión/descompresión de los archivos 7z.
+
+  * **Win10**: 95/98/ME/NT/XP/Vista/7 no probados, pero no debería haber
+problemas. Con Wine se ejecuta pero no he probado nada más. 
+    * **Versiones anteriores de Emuteca** dan problemas con Win10 y hay que actualizar en 7zip que va incluido por una versión que funcione correctamente.
+  * **Procesador: Pentium III**: (y no me extrañaría que funcionara en un 386), aunque algunas operaciones en sistemas con más de 10.000 juegos y 1.500 familas tardan un rato en un incluso en un procesador de 2GHz. Y a la hora de descomprimir algo de un archivo comprimido de 300 megas o más también tarda un ratillo.
+  * **RAM**: unos 8 MiB + Iconos + Imágenes + Textos del juego seleccionado... = **~128MiB**. Para lo que se necesita RAM de verdad es para la compresión/descompresión de los archivos 7z (+1 GiB).
   * **Disco Duro**: ~2MiB + información del sistema = **8-16MiB**... pero esto solo es por parte de Emuteca. Si contamos todo, juegos, emuladores, imágenes, vídeos, música... 1 PiB puede venir justo...
   * Resolución: 800x600 o más.
 

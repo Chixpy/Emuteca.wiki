@@ -144,7 +144,7 @@ Como pueden ser: una redefinición de `WriteLn` y `ReadLn`, o la
 variable `GameManager`.
 
 ## Índice
-[Index](PS/Index)
+[Index](PSIndex)
 
 ## Tipos, variables y funciones ##
 Descripción básica de las variables y funciones añadidas por Emuteca en los
