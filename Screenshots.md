@@ -18,7 +18,7 @@ se ven más cosas (es la que se adapta al tamaño de la ventana).
 
 
 # 0.6.X #
-  * [Formulario principal (en desarrollo)](http://wiki.emuteca.googlecode.com/git/images/0_6/FormPrincipal1.png)
+  * [Formulario principal (en desarrollo)](img/0_6/FormPrincipal1.png)
   * [Formulario principal (terminado)](http://wiki.emuteca.googlecode.com/git/images/0_6/FormPrincipal2.png)
   * [Gestor sistemas - 1ª pestaña](http://wiki.emuteca.googlecode.com/git/images/0_6/GestSist1.png)
   * [Gestor sistemas - 2ª pestaña](http://wiki.emuteca.googlecode.com/git/images/0_6/GestSist2.png)
