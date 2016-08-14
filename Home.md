@@ -11,7 +11,8 @@ Notas. XD XD XD XD.
 
 Aunque nada mejor que una captura de pantalla para verlo de forma rápida
 
-![img/0_6/FormPrincipal2.png](img/0_6/FormPrincipal2.png)
+
+![](https://raw.githubusercontent.com/wiki/Chixpy/Emuteca/img/0_6/FormPrincipal2.png)]
 
 # Tabla de contenidos #
 
