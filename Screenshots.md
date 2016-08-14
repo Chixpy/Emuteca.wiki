@@ -16,6 +16,33 @@ de la ventana, por tanto en aquellas en las que en el formulario principal
 están desplegados todos los paneles si se redimensiona en la lista de juegos
 se ven más cosas (es la que se adapta al tamaño de la ventana).
 
+# 0.7.X #
+A pesar de que nunca dejó de ser una beta estaba bastante avanzada, y aquí
+muestro dos imágenes comparando algunas revisiones internas:
+
+0.7.0.53
+[[img/0_7/GameManager 0_7_0_53.png]]
+
+0.7.0.49
+[[img/0_7/GameManager 0_7_0_49.png]]
+
+0.7.0.44
+[[img/0_7/GameManager 0_7_0.png]]
+
+Gestor de sistemas
+[[img/0_7/SystemManager 0_7_0_49.png]]
+
+Gestor emuladores
+[[img/0_7/EmulatorManager 0_7_0_49.png]]
+
+Gestor multimedia
+[[img/0_7/MediaManager 0_7_0_49.png]]
+
+Gestor de scripts
+[[img/0_7/ScriptManager 0_7_0_49.png]]
+
+About
+[[img/0_7/About 0_7_0_53.png]]
 
 # 0.6.X #
   * [Formulario principal (en desarrollo)](img/0_6/FormPrincipal1.png)
