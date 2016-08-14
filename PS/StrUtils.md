@@ -1,3 +1,4 @@
+~~~
 CL.AddDelphiFunction('Function AnsiStartsText( const ASubText, AText : AnsiString) : Boolean');
  CL.AddDelphiFunction('Function AnsiEndsText( const ASubText, AText : AnsiString) : Boolean');
  CL.AddDelphiFunction('Function AnsiReplaceText( const AText, AFromText, AToText : AnsiString) : AnsiString');
@@ -81,4 +82,4 @@ CL.AddDelphiFunction('Function AnsiStartsText( const ASubText, AText : AnsiStrin
  CL.AddDelphiFunction('Function TrimLeftSet(const S: String;const CSet:TSysCharSet): String;');
  CL.AddDelphiFunction('Function TrimRightSet(const S: String;const CSet:TSysCharSet): String;');
  CL.AddDelphiFunction('Function TrimSet(const S: String;const CSet:TSysCharSet): String;');
- 
+~~~ 

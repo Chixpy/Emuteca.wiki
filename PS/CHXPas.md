@@ -1,3 +1,4 @@
+~~~
   // Input and Output
   Sender.AddMethod(Self, @cCHXScriptEngine.WriteLn,
     'procedure WriteLn(const s: String)');
@@ -49,3 +50,4 @@
     'function AskFile(const aTitle, aExt, DefFile: String): String;');
   Sender.AddMethod(Self, @cCHXScriptEngine.AskFolder,
     'function AskFolder(const aTitle, DefFolder: String): String;');  
+~~~
