@@ -1,4 +1,4 @@
-~~~
+~~~delphi
 { Compiletime Controls support }
 unit uPSC_controls;
 {$I PascalScript.inc}

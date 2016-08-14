@@ -1,4 +1,4 @@
-~~~
+~~~delphi
   // Input and Output
   Sender.AddMethod(Self, @cCHXScriptEngine.WriteLn,
     'procedure WriteLn(const s: String)');

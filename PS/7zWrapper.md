@@ -1,4 +1,4 @@
-~~~
+~~~delphi
 CL.AddConstantN('kw7zCacheFileExt','String').SetString( '.txt');
   CL.AddClassN(CL.FindClass('TOBJECT'),'w7zException');
  CL.AddDelphiFunction('Procedure w7zListFiles( const aFilename : string; PackedFiles : TStrings; const OnlyPaths : boolean; const UseCache : boolean; const Password : string)');

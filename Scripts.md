@@ -143,6 +143,9 @@ Emuteca añade otras cuantas funciones y variables para el manejo de los datos.
 Como pueden ser: una redefinición de `WriteLn` y `ReadLn`, o la
 variable `GameManager`.
 
+## Índice
+[Index](PS/Index.md)
+
 ## Tipos, variables y funciones ##
 Descripción básica de las variables y funciones añadidas por Emuteca en los
 script.

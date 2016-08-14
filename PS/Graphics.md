@@ -1,4 +1,4 @@
-~~~
+~~~delphi
 { Compiletime Graphics support }
 unit uPSC_graphics;
 

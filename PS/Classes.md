@@ -1,4 +1,4 @@
-~~~
+~~~delphi
  with Cl.AddClassN(cl.FindClass('TPersistent'), 'TStrings') do
   begin
     IsAbstract := True;

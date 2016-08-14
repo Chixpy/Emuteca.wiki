@@ -1,4 +1,4 @@
-~~~
+~~~delphi
 { Compiletime Buttons support }
 unit uPSC_buttons;
 {$I PascalScript.inc}

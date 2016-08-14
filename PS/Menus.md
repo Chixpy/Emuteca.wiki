@@ -1,4 +1,4 @@
-~~~
+~~~delphi
 { Menus Import Unit }
 Unit uPSC_menus;
 {$I PascalScript.inc}

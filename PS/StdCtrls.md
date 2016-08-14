@@ -1,4 +1,4 @@
-~~~
+~~~delphi
 { Compiletime STDCtrls support }
 unit uPSC_stdctrls;
 

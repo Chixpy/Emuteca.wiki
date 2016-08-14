@@ -1,4 +1,4 @@
-~~~
+~~~delphi
 { Compiletime Extctrls support }
 unit uPSC_extctrls;
 

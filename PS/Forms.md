@@ -1,4 +1,4 @@
-~~~
+~~~delphi
 { Compiletime Forms support }
 unit uPSC_forms;
 {$I PascalScript.inc}
