@@ -4,8 +4,6 @@ Listado de cosas por hacer.
 # Urgente #
   * **Volver a reimplementar todo lo que tenía la versión 0.6.X.XX para la versión 0.7.0.XX.**
 
-[Otras notas de desarrollo](http://emuteca.googlecode.com/svn/trunk/DevNotes.txt)...
-
 Este es el listado que llegó arrastrando hasta la versión 0.6.X:
 
 # Cosas por hacer #

@@ -76,7 +76,7 @@ lo básico: Descomprimir el juego y ejecutar el emulador
   * [Gestor emuladores - 2ª pestaña](img/0_1/GestEmuladores2.png)  
   * [Gestor multimedia](img/0_1/GestMultimedia.png) 
   
- [Como curiosidad lista de formatos gráficos que reconocía](img/0_1/FormatosImg.png) Lástima que esa librería tuviera _Leaks_ de memoria... (fue cambiada en la versión 0.3, creo)
+[Como curiosidad lista de formatos gráficos que reconocía](img/0_1/FormatosImg.png) Lástima que esa librería tuviera _Leaks_ de memoria... (fue cambiada en la versión 0.3, creo)
 
 # Abortos con Lazarus en la época Delphi #
 Para los que se pregunten por la posibilidad de hacer el programa para que

@@ -3,10 +3,10 @@ creado inicialmente cuando se ejecuta el programa.
 
 Desde este formulario se accede a la lista de juegos y fichero asociados a
 dichos juegos
-![http://wiki.emuteca.googlecode.com/git/images/0_7/GameManager%200_7_0.png](http://wiki.emuteca.googlecode.com/git/images/0_7/GameManager%200_7_0.png)
+![img/0_7/GameManager%200_7_0.png](img/0_7/GameManager%200_7_0.png)
 
 Inicialmente está divido en tres partes diferentes:
-![http://code.google.com/p/emuteca/source/browse/wiki/images/0_7/GameManager%200_7_0.png](http://code.google.com/p/emuteca/source/browse/wiki/images/0_7/GameManager%200_7_0.png)
+![img/0_7/GameManager%200_7_0.png_-_Sections](img/0_7/GameManager%200_7_0_-_Sections.png)
 
   * En la parte izquierda se encuentra la imagen y el texto de información del sistema y el emulador, y el editor de los datos básicos del juego o grupo seleccionado en sus respectivas pestañas.
   * En la parte central se encuentra la propia lista de juegos en sí, así como el la barra de herramientas, dónde se encuentra el menú principal; además de los campos para seleccionar sistema y realizar búsquedas.
