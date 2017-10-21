@@ -1,28 +1,37 @@
-Si quieres ver la evolución visual del programa puedes ir a la
-[galería de imágenes](Screenshots)
+Si quieres ver la evolución visual del programa puedes ir a la [galería de imágenes](Screenshots)
 
-# Test - Emuteca 0.7.0.XX #
-Para un futuro muy, muy lejano.
+# 0.8.0.XX #
+En un futuro lejano.
 
-La versión 0.7.0 ya no está desarrollada con Delphi 7, está siendo rehecha
-casi desde cero con Lazarus, y posteriormente con CodeTyphon, aunque también
-he hecho algunos experimentillos con !wxDevCPP (sí, C++) y Delphi 2009.
+La versión que está en desarrollo actualmente vuelve estar comenzada desde cero (otra vez..). En principio tampoco se quiere añadir muchas más cosas de las que tiene la versión 0.7. Compilada con CodeTyphon.
 
-Seguro que se perderán cosas por el camino. De entrada, muy posiblemente
-no se podrá reproducir música o vídeos (al menos internamente como antes lo
-hacía).
+Se ha revisado sobre todo la estructura interna con los siguientes objetivos:
 
-El código principal ya es funcional, lista juegos y grupos/familia, descomprime
-y ejecuta el emulador correspondiente. Pero faltan retoques por aquí y por
-allí...
+  * Mayor rapidez a la hora de cargar y listar los juegos.
+  * Hacer las tareas largas que no interfieren en el funcionamiento en segundo plano.
+  * Poder listar juegos de todos los sistemas simultáneamente.
+  * Poder filtrar los juegos en base a etiquetas.
+  * Independizar el funcionamiento interno respecto a la interfaz.
+    * Con posibilidad de desarrollar un entorno gráfico aparte del "editor" (¿Para la versión 1.0, tal vez? ).
+  
+  
+
+# Emuteca 0.7.0.XX Beta #
+[Descarga](https://github.com/Chixpy/Emuteca/releases/tag/v0.7.0.59-beta)
+
+No pasó de Beta... El ejecutable es de depuración y al salir muestra un mensaje con la memoria usada (aunque ponga "error", no se trata de uno como tal a no ser que tenga mucho texto y salgan muchos mensajes seguidos).
+
+La versión 0.7.0 fue rehecha casi desde cero con Lazarus, y posteriormente con CodeTyphon, aunque también he hecho algunos experimentillos con wxDevCPP (sí, C++) y Delphi 2009.
+
+Se perdieron cosas por el camino debido a cosas específicas de Delphi en Windows como el reproducir música o vídeos de forma interna (aunque tenía pesado la forma de suplirlo con MPlayer).
+
+El código principal es bastante funcional, lista juegos y grupos/familia, descomprime y ejecuta el emulador correspondiente. Pero faltan retoques por aquí y por allí...
 
 ## Interno ##
   * Supuestamente, todo debería funcionar en UTF8.
   * **Gestor de script**, posibilita la creación y ejecución de scripts en Pascal (gracias a [Pascal Script](http://www.remobjects.com/ps.aspx)) para manejar los datos de los juegos y listas, entre otras cosas. Todas las opciones que había en el menú herramientas (renombrado, parsear TOSEC, etc.) serán convertidas a scripts.
   * Separación más clara entre juego y familia/grupo (antes eran incluso lo mismo...). Cambios en las propiedades de ambas clases.
-  * Búsqueda de ficheros alternativa en la que un zip o carpeta contiene varias imágenes (estilo actual como lo hace MAME, para entenderlo mejor). Además se han añadido las siguiente extensiones: CBR/CBZ/CB7
-  * TODO: Todo aquellos que tenía la versión 0.6
-  * TODO: Mirar como puedo acelerar muchas cosas.
+  * Búsqueda de ficheros alternativa en la que un zip o carpeta contiene varias imágenes (estilo actual como lo hace MAME, para entenderlo mejor). Además se han añadido las siguiente extensiones: CBR/CBZ/CB7.
 
 ## Formulario principal ##
   * Debido al Gestor de Scripts, las opciones chapuceras (en el buen sentido de la palabra chapuza) del menú utilidades están siendo convertidas en scripts.
@@ -34,17 +43,16 @@ allí...
   * Directorio de juegos siempre recursivo (no encuentro ninguna razón para que no lo sea); aunque realmente en vez quitar la opción, la oculto y sigue funcionando. Hay que editar el archivo de configuración de los sistemas.
   * Quitada la opcion **No buscar en comprimidos**. Por ejemplo, para MAME con poner "zip" entre las extensiones del sistema es suficiente para que no busque "dentro" de ese tipo de archivos.
   * A cada sistema se le puede asignar una imagen de fondo para la lista.
-  * TODO: Implementar lectura y guardado de los directorios de los tipos de ficheros que faltan.
 
 ## Gestor emuladores ##
   * Añadida posibilidad de añadir un icono y una imagen para el emulador.
 
 # 20100524 - Emuteca 0.6.2.38 #
-[Descarga](http://emuteca.googlecode.com/files/Emuteca_0_6_2_38.7z). Ultima
-versión realizada con Delphi 7
+~~Descarga~~
 
-En esta versión mi mayor propósito era arreglar la transparencia de fondo en los
-PNG y a ver si conseguía hacer que los .ico se redimensionen y se vean como debe.
+Versión realizada con Delphi 7.
+
+En esta versión mi mayor propósito era arreglar la transparencia de fondo en los PNG y a ver si conseguía hacer que los .ico se redimensionen y se vean como debe.
 
   * Cambiada la librería de gráficos TNGmages por las librería de JVCL `pngimage` (dentro de la carpeta `devtools/MakePNG`). **Por fin se ven transparente como debe**, a cambio **ya no reconoce los .mng** (mejor usar .mpg en su carpeta correspondiente) ni los .jng (formato casi nada usado) entre otros.
   * El gestor multimedia renombraba mal los ficheros si se asignaban a un juego (no quitaba los paréntesis ni corchetes).
@@ -54,6 +62,7 @@ PNG y a ver si conseguía hacer que los .ico se redimensionen y se vean como deb
 
 Tan solo son unos arreglos de fallos evidentes y rápidos que se colaron
 en la anterior versión:
+
   * Fallo en el gestor multimedia en el que tenía repetido una parte del código (Lo raro es que lo he usado intensivamente y no había visto el fallo)
   * Fallo al leer del fichero de configuración las extensiones de los vídeos demo y la música demo, y por tanto no se mostraban como debían en el gestor multimedia (Aunque no se veía por el fallo anterior...).
   * Al exportar ya no se exporta los datos de cuantas veces se ha jugado y demás.
