@@ -3,8 +3,14 @@ Si quieres ver la evolución visual del programa puedes ir a la [galería de im�
 # 0.8.0.XX #
 En un futuro lejano.
 
-La versión que está en desarrollo actualmente vuelve estar comenzada desde cero (otra vez..). En principio tampoco se quiere añadir muchas más cosas de las que tiene la versión 0.7. Compilada con CodeTyphon.
+La versión que está en desarrollo actualmente vuelve estar comenzada desde cero (otra vez..). En principio tampoco se quiere añadir muchas más cosas de las que tiene la versión 0.7.
 
+En principio desarrollada en CodeTyphon, pero posteriormente portada a Lazarus limpio con un par de módulos externos (que CodeTyphon incluía de serie).
+  * [VirualTreeView para Lazarus](https://github.com/blikblum/VirtualTreeView-Lazarus.git), la rama lazarus_v5. Que hay que instalar en el propio Lazarus.
+  * [Pascal Script](https://github.com/remobjects/pascalscript.git), en su última versión, la que incluye Lazarus por defecto es antigua. Al ya estar incluido es más complicado "intalarla" en Lazarus, y por tanto tan solo se usa en el propio proyecto.
+  
+Ambos módulos están incluidos como submódulos (de sólo lectura) en GIT, para conocer la versión exacta usada.
+  
 Se ha revisado sobre todo la estructura interna con los siguientes objetivos:
 
   * Mayor rapidez a la hora de cargar y listar los juegos.
