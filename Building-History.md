@@ -37,7 +37,7 @@ archivos. Las otras soluciones no me terminaban de convencer y se me ocurrió
 probar a ver si eran compatibles con Lazarus... en un principio añadí todas
 las dependencias de _JclCompression_ (¡Una burrada de código!), corregí los
 errores de compilación (más bien la puse entre comentarios, y resultó que
-no se usaba esa parte de código), recompile los .o necesarios porque !FPC
+no se usaba esa parte de código), recompile los .o necesarios porque FPC
 usa otro formato (vaya, esto no tiraba, bueno los 7z sí, pero zip no),
 cambié los .inc para que usaran zlib1.dll y ¡Tachán! como la seda. Aunque
 es una pena la necesidad de 300.000 líneas para manejar ficheros comprimidos

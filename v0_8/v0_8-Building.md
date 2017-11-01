@@ -1,6 +1,6 @@
-Herramientas usadas para compilar Emuteca v0.8 ([(Ver otras versiones)](Building)).
+Herramientas usadas para compilar Emuteca v0.8 ([Ver otras versiones](Building)).
 
-#Desde Emuteca v0.8.0.104#
+# Desde Emuteca v0.8.0.104 #
 
 ## Lazarus ##
 [Página principal de Lazarus](http://www.lazarus.freepascal.org/)

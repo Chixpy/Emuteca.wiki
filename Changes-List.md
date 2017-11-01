@@ -1,7 +1,7 @@
 Si quieres ver la evolución visual del programa puedes ir a la [galería de imágenes](Screenshots)
 
 # 0.8.0.XX #
-En un futuro lejano. [Si la quieres compilar...](v0_8Building)
+En un futuro lejano. [Si la quieres compilar...](v0_8-Building)
 
 La versión que está en desarrollo actualmente vuelve estar comenzada desde cero (otra vez..). En principio tampoco se quiere añadir muchas más cosas de las que tiene la versión 0.7.
 
