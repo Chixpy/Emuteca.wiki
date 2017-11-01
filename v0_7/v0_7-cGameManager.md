@@ -80,7 +80,7 @@ cGameManager = class
 
 ## Métodos ##
 
-### Contructor ###
+### Constructor ###
 **constructor Create(const aSystemsFile: UTF8String; const aTempFolder:
 UTF8String; const aTempFile: UTF8String);**
 

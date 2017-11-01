@@ -16,9 +16,9 @@ Aunque nada mejor que una captura de pantalla para verlo de forma rápida.
 # Version 0.7 #
 Ésta es la ayuda que había en la versión 0.7 (y anteriores):
 
-  * [Manual de usuario](Manual)
+  * [Manual de usuario](v0_7-Manual)
   * [Galería de imágenes](Screenshots)
-  * [Lista de cambios del programa](ChangeList)
-  * [Herramientas necesarias para la compilación](Building)
-  * [Preguntas frecuentes](FAQ)
-  * [Cosas por hacer](ToDo)
+  * [Lista de cambios del programa](Changes-List)
+  * [Herramientas necesarias para la compilación](v0_7-Building)
+  * [Preguntas frecuentes](v0_7-FAQ)
+  * [Cosas por hacer](v0_7-ToDo)

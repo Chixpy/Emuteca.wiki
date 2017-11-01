@@ -1,14 +1,8 @@
-# Tabla de Contenidos #
-  * [Inicio](Home)
-  * [Manual de usuario](Manual)
-    * [Instalación](Instalation)
-    * [Primeros pasos para usar Emuteca](FirstSteps)
-    * [Las ventanas de los gestores y sus elementos](Managers)
-    * [Ejemplos de configuración](SystemExamples)
-  * [Preguntas frecuentes](FAQ)
-  * [Problemas](Problems)
-  * [Lista de cambios](ChangeList)
-  * [Galería de imágenes](Screenshots)
-  * [Cosas por hacer](ToDo)
-  * [Herramientas usadas](Building)
-  * [Ayuda con los script](Scripts)
+# Inicio ayuda #
+* [Emuteca v0.7](v0_7-Home)
+* [Emuteca v0.8](v0_8-Home)
+
+# Ayuda común#
+* [Capturas de pantalla](Screenshots)
+* [Lista de cambios](Changes-List)
+* [Historia de compilado](Building-History)

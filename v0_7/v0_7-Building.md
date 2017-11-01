@@ -1,5 +1,5 @@
-Este es el listado de las utilidades, librerías y componentes usados para
-compilar _Emuteca_ ([(Otras versiones)](Building)).
+Listado de las utilidades, librerías y componentes usados para
+compilar _Emuteca_ ([(Ver otras versiones)](Building)).
 
 # Emuteca 0.7.0.46 - 0.8.0.104 (alphas) #
 ## Lazarus CodeTyphon ##
@@ -191,4 +191,4 @@ Usada solo en la [revisión 162](http://code.google.com/p/emuteca/source/detail?
 Usada para probar una nueva librería para los gráficos sustituyendo TNGImage 1.2
 
 # Un poco de historia #
-Si quieres conocer un poco la historia de todos estos cambios y la motivación visita: [BuildingHistory](BuildingHistory)
+Si quieres conocer un poco la historia de todos estos cambios y la motivación visita: [Historia de compilado](Building-History)

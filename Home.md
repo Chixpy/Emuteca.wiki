@@ -21,5 +21,5 @@ Aquí se encuentra la ayuda de la v0.8 que se encuentra de nuevo y va a ser rees
 
 * [Inicio](v0_7-Home)
 
-[[img/0_7/GameManager 0_7_0_53.png|v0_7-Home]]
+[[img/0_7/GameManager 0_7_0_53.png]]
 

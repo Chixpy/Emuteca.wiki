@@ -1,8 +1,6 @@
 En esta página se describen los procesos de instalación, desinstalación y
 actualización. Así como los ficheros relacionados con el programa.
 
-
-
 # Instalación #
 La instalación de Emuteca consiste simplemente en descomprimir el fichero .7z
 en la carpeta que se prefiera. La carpeta debe ser editable por el programa

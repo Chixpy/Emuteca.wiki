@@ -160,7 +160,7 @@ editando la información de lo que tengas XD XD
 
 NOTA: Para Nintendo Game & Watch esto es útil.
 
-## Ejecutables MSDOS (DosBox/Aeon/!ScummVM) ##
+## Ejecutables MSDOS (DosBox/Aeon/ScummVM) ##
 Se puede hacer algo pero hay que prepararlo bien y mirar cada caso...
 ### DOSBox ###
 Una idea:
