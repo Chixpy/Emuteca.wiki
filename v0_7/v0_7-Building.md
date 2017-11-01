@@ -1,7 +1,5 @@
-Esta es la ayuda de compilación para Emuteca v0.7 ([Otras versiones](Building)).
-
 Este es el listado de las utilidades, librerías y componentes usados para
-compilar _Emuteca_
+compilar _Emuteca_ ([(Otras versiones)](Building)).
 
 # Emuteca 0.7.0.46 - 0.8.0.104 (alphas) #
 ## Lazarus CodeTyphon ##
@@ -60,7 +58,7 @@ Usado desde la versión 0.7.0.39 hasta la 0.7.0.45
 ## TurboPowerIPro ##
 Paquete que viene con Lazarus pero que hay que instalar de forma separada.
 
-Con él se podía visualizar !HTML, pero al luego sustituí los visualizadores
+Con él se podía visualizar HTML, pero al luego sustituí los visualizadores
 de texto por TMemo normales.
 
 Usado en alguna versión entre 0.7.0.39 y 0.7.0.45
@@ -192,5 +190,5 @@ Usada solo en la [revisión 162](http://code.google.com/p/emuteca/source/detail?
 
 Usada para probar una nueva librería para los gráficos sustituyendo TNGImage 1.2
 
-# Un poco de historia:#
+# Un poco de historia #
 Si quieres conocer un poco la historia de todos estos cambios y la motivación visita: [BuildingHistory](BuildingHistory)

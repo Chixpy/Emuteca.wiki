@@ -47,7 +47,8 @@ Esto tiene un problema; y es que al intentar mostrar un formulario por primera v
 
 Al igual que a partir de la v0.7 es utilizado para la documentación técnica de código fuente. No interviene en el proceso de compilación, pero explica el porqué del formato usado en los comentarios.
 
- 
+# Un poco de historia #
+Si quieres conocer un poco la historia de todos estos cambios y la motivación visita: [BuildingHistory](BuildingHistory)
 
 
 
