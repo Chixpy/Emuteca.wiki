@@ -22,35 +22,35 @@ muestro dos imágenes comparando algunas revisiones internas:
 
 0.7.0.53
 
-[[img/0_7/GameManager 0_7_0_53.png]]
+![GameManager 0.7.0.53](img/0_7/GameManager%200_7_0_53.png)
 
 0.7.0.49
 
-[[img/0_7/GameManager 0_7_0_49.png]]
+![GameManager 0.7.0.49](img/0_7/GameManager%200_7_0_49.png)
 
 0.7.0.44
 
-[[img/0_7/GameManager 0_7_0.png]]
+![GameManager 0.7.0.44](img/0_7/GameManager%200_7_0.png)
 
 Gestor de sistemas
 
-[[img/0_7/SystemManager 0_7_0_49.png]]
+![SystemManager 0.7.0.49](img/0_7/SystemManager%200_7_0_49.png)
 
 Gestor emuladores
 
-[[img/0_7/EmulatorManager 0_7_0_49.png]]
+![EmulatorManager 0.7.0.49](img/0_7/EmulatorManager%200_7_0_49.png)
 
 Gestor multimedia
 
-[[img/0_7/MediaManager 0_7_0_49.png]]
+![MediaManager 0.7.0.49](img/0_7/MediaManager%200_7_0_49.png)
 
 Gestor de scripts
 
-[[img/0_7/ScriptManager 0_7_0_49.png]]
+![ScriptManager 0.7.0.49](img/0_7/ScriptManager%200_7_0_49.png)
 
 About
 
-[[img/0_7/About 0_7_0_53.png]]
+![About 0.7.0.49](img/0_7/About 0_7_0_53.png)
 
 # 0.6.X #
   * [Formulario principal (en desarrollo)](img/0_6/FormPrincipal1.png)

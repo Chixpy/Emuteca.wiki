@@ -54,3 +54,9 @@ con Lazarus era un derroche... Pero seguía sin encontrar algo que me
 convenciera para sustituirlo. Así día me levanté y me puse a hacer
 una interfaz simple y cutre que realice llamadas a 7z.exe y 7zG.exe para quitar
 todo ese código desaprovechado.
+
+Durante unos años dejé el proyecto un poco de lado, aunque estuviera incompleto, era bastante funcional y continúaba usando Emuteca; tan sólo corregía algún que otro errorcillo. Cuando lo quise retomar otra vez un poco más en serio para añadirle una serie de cosas (por ejemplo listar juegos independientemente del sistema del que fueran), ví que tenía que reestructurar toda estructura interna y comenzar como quien dice desde cero. Y sin haber mostrado al menos una beta de la versión 0.7 pasé a la 0.8.
+
+Al comienzo de dicha estructuración estuve probando otra serie de puntos de vista en la forma de gestionar la estructura, separar datos de sus vistas y demás. Aunque en el fondo al final no es que haya cambiado demasiado...
+
+Todo esto, usando CodeTyphon para compilar. Hasta que llegó una versión en la que en su manía de querer ocultar sus origenes decidieron cambiar las extensiones de los archivos usadas por Lazarus y otras cosas. Que fue cuando decidí volver a usar Lázarus oficial otra vez para la versión 0.8 junto a un par de componentes externos: PascalScript y VirtualTreeView.

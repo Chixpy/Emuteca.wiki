@@ -11,12 +11,12 @@ asignados).
 También muestra la información básica y ficheros del sistema seleccionado;
 así como del emulador usado por el sistema.
 
-![GameManager 0.7.049](../img/0_7/GameManager%200_7_0_49.png)
+![GameManager 0.7.049](img/0_7/GameManager%200_7_0_49.png)
 
 # Gestor de sistemas #
 > _Puedes ver información más detallada [en su página correspondiente](v0_7-System-Manager)_
 
-![SystemManager 0.7.049](../img/0_7/SystemManager%200_7_0_49.png)
+![SystemManager 0.7.049](img/0_7/SystemManager%200_7_0_49.png)
 
 Con el Gestor de Sistemas se pueden configurar todos los datos de los sistemas,
 asignar imágen, texto e icono de sistema; así como todas las carpetas donde
@@ -26,7 +26,7 @@ videojuegos (así como definir su modo de búsqueda).
 # Gestor de emuladores #
 > _Puedes ver información más detallada [en su página correspondiente](v0_7-Emulator-Manager)_
 
-![EmulatorManager 0.7.049](../img/0_7/EmulatorManager%200_7_0_49.png)
+![EmulatorManager 0.7.049](img/0_7/EmulatorManager%200_7_0_49.png)
 
 Con el Gestor de Emuladores, muy similar al de sistemas, se puede configurar
 los diferentes datos de los distintos emuladores, así como los parámetros de
@@ -35,7 +35,7 @@ la línea de comandos.
 # Gestor multimedia #
 > _Puedes ver información más detallada [en su página correspondiente](v0_7-Media-Manager)_
 
-![MediaManager 0.7.049](../img/0_7/MediaManager%200_7_0_49.png)
+![MediaManager 0.7.049](img/0_7/MediaManager%200_7_0_49.png)
 
 Con el Gestor Multimedia se pueden asignar (mejor dicho, renombrar) ficheros
 para que sean usados por los distintos juegos o grupos.
@@ -43,7 +43,7 @@ para que sean usados por los distintos juegos o grupos.
 # Gestor de Scripts #
 > _Puedes ver información más detallada [en su página correspondiente](v0_7-Script-Manager)_
 
-![ScriptManager 0.7.049](../img/0_7/ScriptManager%200_7_0_49.png)
+![ScriptManager 0.7.049](img/0_7/ScriptManager%200_7_0_49.png)
 
 Con el Gestor de Scripts se puede manejar los datos de los juegos de forma
 _abulta_, teniendo acceso a todas estructuras internas (bueno, las públicas

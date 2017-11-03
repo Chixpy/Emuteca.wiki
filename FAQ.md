@@ -92,7 +92,7 @@ Como ejemplos extremos del funcionamiento, se pueden probar cosas como:
 ## ¿Que formatos soporta? ##
 Esta información se puede encontrar en la caja de diálogo "Acerca de Emuteca..."
 
-![About form 0.7.0.53](img/v0_7/About 0_7_0_53.png)
+![Imagen de AboutForm 0.7.0.53](img/v0_7/About%200_7_0_53.png)
 
 Aunque estas extensiones (y el orden de preferencia) se pueden cambiar en el
 archivo de configuración "Emuteca.ini" a mano o através del gestor de

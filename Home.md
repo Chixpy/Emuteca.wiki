@@ -14,12 +14,12 @@ Aquí se encuentra la ayuda de la v0.8 que se encuentra de nuevo y va a ser rees
 
 * [Inicio](v0_8-Home)
 
-[[img/0_8/GameManager 0_8_0_106.png]]
+![Imagen de GameManager 0.8.0.106](img/0_8/GameManager%200_8_0_106.png)
 
 # Version 0.7 y anteriores #
 Ésta es la ayuda que había en la versión 0.7 (y anteriores), que no va a ser actualizada y se mantiene como referencia. Puede que algunas cosas esten obsoletas y no se correspondan tampoco con el avance del desarrollo en dicha versión.
 
 * [Inicio](v0_7-Home)
 
-[[img/0_7/GameManager 0_7_0_53.png]]
+![Imagen de GameManager 0.8.0.106](img/0_7/GameManager%200_7_0_53.png)
 

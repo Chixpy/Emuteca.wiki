@@ -11,7 +11,7 @@ Notas. XD XD XD XD.
 
 Aunque nada mejor que una captura de pantalla para verlo de forma rápida.
 
-![Emuteca 0.6.X.X](../img/0_6/FormPrincipal2.png)
+![Emuteca 0.6.X.X](img/0_6/FormPrincipal2.png)
 
 # Version 0.7 #
 Ésta es la ayuda que había en la versión 0.7 (y anteriores):

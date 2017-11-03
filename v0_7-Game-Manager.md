@@ -3,10 +3,10 @@ creado inicialmente cuando se ejecuta el programa.
 
 Desde este formulario se accede a la lista de juegos y fichero asociados a
 dichos juegos
-![GameManager 0.7.0](../img/0_7/GameManager 0_7_0.png)
+![GameManager 0.7.0](img/0_7/GameManager 0_7_0.png)
 
 Inicialmente está divido en tres partes diferentes:
-![GameManager 0.7.0 - Sections](../img/0_7/GameManager%200_7_0_-_Sections.png)
+![GameManager 0.7.0 - Sections](img/0_7/GameManager%200_7_0_-_Sections.png)
 
   * En la parte izquierda se encuentra la imagen y el texto de información del sistema y el emulador, y el editor de los datos básicos del juego o grupo seleccionado en sus respectivas pestañas.
   * En la parte central se encuentra la propia lista de juegos en sí, así como el la barra de herramientas, dónde se encuentra el menú principal; además de los campos para seleccionar sistema y realizar búsquedas.
