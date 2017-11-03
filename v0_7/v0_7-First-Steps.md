@@ -3,7 +3,7 @@ forma rápida, con el mínimo esfuerzo en la configuración para que funcione.
 
 Ahora con vídeo y todo (Emuteca 0.6 y con _Epic Fail_ al final)
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/KlsoZ65PCU4/0.jpg)](http://www.youtube.com/watch?v=KlsoZ65PCU4)
+[![Emuteca 0.6 example](http://img.youtube.com/vi/KlsoZ65PCU4/0.jpg)](http://www.youtube.com/watch?v=KlsoZ65PCU4)
 
 Si ya tienes [instalado](v0_7-Instalation) Emuteca, ejecútalo y... obtienes una
 ventana fea y vacía con los colores blanco y gris (o los colores que tengas

@@ -1,5 +1,5 @@
 Listado de las utilidades, librerías y componentes usados para
-compilar _Emuteca_ ([(Ver otras versiones)](Building)).
+compilar _Emuteca_ 0.7 y anteriores. ([(Ver otras versiones)](Building)).
 
 # Emuteca 0.7.0.46 - 0.8.0.104 (alphas) #
 ## Lazarus CodeTyphon ##

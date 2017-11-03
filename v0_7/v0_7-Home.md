@@ -11,7 +11,7 @@ Notas. XD XD XD XD.
 
 Aunque nada mejor que una captura de pantalla para verlo de forma rápida.
 
-[[../img/0_6/FormPrincipal2.png]]
+![Emuteca 0.6.X.X](../img/0_6/FormPrincipal2.png)
 
 # Version 0.7 #
 Ésta es la ayuda que había en la versión 0.7 (y anteriores):
@@ -20,5 +20,5 @@ Aunque nada mejor que una captura de pantalla para verlo de forma rápida.
   * [Galería de imágenes](Screenshots)
   * [Lista de cambios del programa](Changes-List)
   * [Herramientas necesarias para la compilación](v0_7-Building)
-  * [Preguntas frecuentes](v0_7-FAQ)
-  * [Cosas por hacer](v0_7-ToDo)
+  * [Preguntas frecuentes](FAQ)
+  * [Cosas por hacer](ToDo)

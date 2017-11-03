@@ -142,7 +142,7 @@ Las más básica, por ejemplo, son `WriteLn` y `ReadLn` para mostrar o preguntar
 una cadena.
 
 Para una lista de constantes, tipos, variables y funciones comprueba el
-[Índice de Pascal Script](PSIndex).
+[Índice de Pascal Script](v0_7-PSIndex).
 
 ## Otras cosas de interés ##
 ###Crear TStringList###
