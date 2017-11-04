@@ -7,7 +7,7 @@ extraer de un comprimido pues extraje todos los de ese juego para hacer las
 capturas XD XD.
 
 Bueno, para no sobrecargar esta página de imágenes solo pondré las imagenes de
-la versión actual las demás serán enlaces a las mismas. Las versiones 0.3.1 y
+la versión en desarrollo y la actual, las demás serán enlaces a las mismas. Las versiones 0.3.1 y
 anteriores estaban subidas a Geocities, pero como Yahoo cerró ese servicio
 fue cuando traje Emuteca aquí.
 
@@ -16,9 +16,14 @@ de la ventana, por tanto en aquellas en las que en el formulario principal
 están desplegados todos los paneles si se redimensiona en la lista de juegos
 se ven más cosas (es la que se adapta al tamaño de la ventana).
 
+# 0.8 #
+Todavía en fase de desarrollo pero funcional
+
+![GameManager 0.8.0.106](img\0_8\GameManager%200_8_0_106.png)
+
 # 0.7.X #
 A pesar de que nunca dejó de ser una beta estaba bastante avanzada, y aquí
-muestro dos imágenes comparando algunas revisiones internas:
+muestro algunas revisiones internas:
 
 0.7.0.53
 
@@ -50,7 +55,7 @@ Gestor de scripts
 
 About
 
-![About 0.7.0.49](img/0_7/About 0_7_0_53.png)
+![About 0.7.0.49](img/0_7/About%200_7_0_53.png)
 
 # 0.6.X #
   * [Formulario principal (en desarrollo)](img/0_6/FormPrincipal1.png)
@@ -118,28 +123,24 @@ Para los que se pregunten por la posibilidad de hacer el programa para que
 funcione en más sistemas (Linux, etc.) la verdad es que desde el principio
 había pensado en desarrollarlo con Lazarus.
 
-El cambio a Delphi surgió porque por aquel entonces la versión del VTV
-para Lazarus era bastante antigua respecto a la que había oficialmente y
-tenía bastantes fallos y carencias.
+El cambio a Delphi surgió porque por aquel entonces la versión del VTV para Lazarus era bastante antigua respecto a la que había oficialmente y tenía bastantes fallos y carencias.
 
 ## 0.6 - Lazarus ##
-Esto es lo que hay en la carpeta Lazarus de esa versión, básicamente era un
-esbozo del diseño de Emuteca 0.6, pero no tiene nada más ya que es una
-prueba de como hacer que fueran _localizables_ los textos. A partir de aquí las
-versión de Lazarus, será la correspondiente a la versión de Delphi.
-  * [Formulario principal](img/Laz%200_6/FormPrincipal.png) (¡Guau!, se ven bien las transparencias de la imagen por defecto XD XD)
+Esto es lo que hay en la carpeta Lazarus de esa versión, básicamente era un esbozo del diseño de Emuteca 0.6, pero no tiene nada más ya que es una prueba de como hacer que fueran _localizables_ los textos. A partir de aquí las versión de Lazarus, será la correspondiente a la versión de Delphi.
+
+* [Formulario principal](img/Laz%200_6/FormPrincipal.png) (¡Guau!, se ven bien las transparencias de la imagen por defecto XD XD)
 
 ## 0.1 - Lazarus ##
-Segundo intento de hacer Emuteca bajo Lazarus, no estoy seguro si fue durante
-el cambio de versión 0.3 a 0.4 o de la 0.4 a 0.5. La más avanzada, por ahora,
-y por la que decidi separar la parte de gestión de la parte del entorno.
-  * [Formulario principal](img/Laz%200_1/FormPrincipal.png)
-  * [Gestor sistemas - 1ª pestaña](img/Laz%200_1/GestSistemas1.png)
-  * [Gestor sistemas - 2ª pestaña](img/Laz%200_1/GestSistemas2.png)
+Segundo intento de hacer Emuteca bajo Lazarus, no estoy seguro si fue durante el cambio de versión 0.3 a 0.4 o de la 0.4 a 0.5. La más avanzada, en esa época, y por la que decidi separar la parte de gestión de la parte del entorno.
+
+* [Formulario principal](img/Laz%200_1/FormPrincipal.png)
+* [Gestor sistemas - 1ª pestaña](img/Laz%200_1/GestSistemas1.png)
+* [Gestor sistemas - 2ª pestaña](img/Laz%200_1/GestSistemas2.png)
 
 ## 0.0 - Lazarus ##
-Primer intento de hacer Emuteca, anterior a cualquier versión de Delphi
-  * [Formulario principal](img/Laz%200_0/FormPrincipal1.png)
-  * [Gestor sistemas - 1ª pestaña](img/Laz%200_0/GestSistemas1.png)
-  * [Gestor sistemas - 2ª pestaña](img/Laz%200_0/GestSistemas2.png)
-  * [Gestor sistemas - 3ª pestaña](img/Laz%200_0/GestSistemas3.png)
+Primer intento de hacer Emuteca, anterior a cualquier versión de Delphi.
+
+* [Formulario principal](img/Laz%200_0/FormPrincipal1.png)
+* [Gestor sistemas - 1ª pestaña](img/Laz%200_0/GestSistemas1.png)
+* [Gestor sistemas - 2ª pestaña](img/Laz%200_0/GestSistemas2.png)
+* [Gestor sistemas - 3ª pestaña](img/Laz%200_0/GestSistemas3.png)
