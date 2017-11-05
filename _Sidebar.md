@@ -16,7 +16,7 @@
   * [Instalación](v0_7-Instalation)
   * [Primeros pasos para usar Emuteca](v0_7-First-Steps)
   * [Las ventanas de los gestores y sus elementos](v0_7-Managers)
-  * [Ejemplos de configuración](v0_7-System-Examples)-
+  * [Ejemplos de configuración](v0_7-System-Examples)
 * [Problemas](v0_7-Problems)
 * [Herramientas de compilación](v0_7-Building)
 * [Ayuda con los script (v0.7)](v0_7-Scripts)

@@ -19,7 +19,7 @@ se ven más cosas (es la que se adapta al tamaño de la ventana).
 # 0.8 #
 Todavía en fase de desarrollo pero funcional
 
-![GameManager 0.8.0.106](img\0_8\GameManager%200_8_0_106.png)
+![GameManager 0.8.0.106](img/0_8/GameManager%200_8_0_106.png)
 
 # 0.7.X #
 A pesar de que nunca dejó de ser una beta estaba bastante avanzada, y aquí
