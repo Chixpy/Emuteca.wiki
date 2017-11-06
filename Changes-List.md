@@ -3,12 +3,12 @@ Si quieres ver la evolución visual del programa puedes ir a la [galería de im�
 # 0.8.0.XX #
 En un futuro lejano. [Si la quieres compilar...](v0_8-Building)
 
-La versión que está en desarrollo actualmente vuelve estar comenzada desde cero (otra vez..). En principio tampoco se quiere añadir muchas más cosas de las que tiene la versión 0.7.
+La versión que está en desarrollo actualmente vuelve estar comenzada desde cero (otra vez..). Tampoco se quiere añadir muchas más cosas de las que tiene la versión 0.7.
 
 En principio comenzó a ser desarrollada en CodeTyphon, pero posteriormente portada a Lazarus limpio con un par de módulos externos (que CodeTyphon incluía de serie).
 
-* [VirualTreeView para Lazarus](https://github.com/blikblum/VirtualTreeView-Lazarus.git), la rama lazarus_v5. Que hay que instalar en el propio Lazarus.
-* [Pascal Script](https://github.com/remobjects/pascalscript.git), en su última versión, la que incluye Lazarus por defecto es antigua. Al ya estar incluido es más complicado "intalarla" en Lazarus, y por tanto tan solo se usa en el propio proyecto.
+* [VirualTreeView para Lazarus](https://github.com/blikblum/VirtualTreeView-Lazarus.git), la rama _lazarus_v5_. Que hay que instalar en el propio Lazarus. Posiblemente si durante el desarrollo se actualiza Lazarus se pase a usar la versión 6 ya que esta requiere actualmente la versión Trunk de FPC.
+* [Pascal Script](https://github.com/remobjects/pascalscript.git), en su última versión, la que incluye Lazarus por defecto es antigua. Al ya estar incluido es más complicado "instalarla" en Lazarus, y por tanto tan solo se usa en el propio proyecto.
   
 Ambos módulos están incluidos como submódulos (de sólo lectura) en GIT, para conocer la versión exacta usada.
   
@@ -21,6 +21,32 @@ Se ha revisado sobre todo la estructura interna con los siguientes objetivos:
 * Independizar el funcionamiento interno respecto a la interfaz.
   * Con posibilidad de desarrollar un entorno gráfico aparte del "editor" (¿Para la versión 1.0, tal vez? ).
 * Mayor modularización para evitar repetición de código e independencia sobre el conjunto.  
+
+Una de las ideas barajadas y probadas había sido poder agrupar juegos de distintos sistemas... pero no lo veo claro.
+
+## Interno ##
+* Se cargan todos grupos y juegos de todos los sistema activos. Por tanto ya no hay esperas al cambiar de sistema y se pueden listar todos los juegos de todos los sistemas simultáneamente. A cambio tarda más en arrancar (unos 15 segundos para 50000 juegos y 15000 grupos).
+* Básicamente todos los sistemas que usaban CRC32 para exportar/importar datos de los juegos pasan a usar SHA1 por defecto. Pero esto modificable de todas formas.
+* El SHA1 de los juegos en los sistema se calcula en un proceso paralelo una vez añadidos. Esto acelera el poder añadir juegos en masa y poder interactuar con ellos pero impedirá importar/exportar los datos de los juegos hasta que el proceso haya terminado (si usan SHA1 como identificador obviamente).
+* Cambiada, otra vez, la forma de guardar los datos de los juegos *y* las bases de datos para importar:
+  * Dos ficheros: uno para los juegos y otro para los grupos de cada sistema.
+  * Por defecto en la carpeta `Systems` (antes se guardaban en `Data`).
+  * Formato CVS (Comma Separated Values), aunque los grupos tienen la extensión .egl. Incluso de pueden abrir con cualquier hoja de cálculo, con su cabecera y todo (aunque no lo recomiendo...).
+  * A cambio es mucho más rápida su lectura y escritura (unos 15 segundos para 50000 juegos y 15000 grupos, creo que me repito...).
+  * Ya no se usan .INI, para las bases de datos para exportar/importar.
+  * Ahora también se pueden hacer importaciones parciales, dicho de otro modo cambiar solo los valores de un campo dejando los otros como están (´@´ para señalar que no se debe modificar es campo).
+* Tras muchas pruebas y cambios de perspectiva, al final la estructura interna de organización no ha variado mucho, aunque más cohesionada (por ejemplo, desde un juego se puede acceder al grupo y sistema al que pertenece).
+
+## GUI ##
+* Los iconos de los grupos y juegos ya no se buscan bajo demanda, esto se hace en un proceso paralelo nada más arrancar. Esto posiblemente sea retocado para que _bajo demanda sean buscado por un proceso paralelo_.
+* Se ha quitado el buscar ficheros multimedia que esten de la forma `XXX.zip\NombreJuego.ext`. Es muy lento y entra en conflicto con la forma `NombreJuego.zip\XXX.ext` (Aunque realmente dicha búsqueda solo entraba en funcionamiento si no se encontraban archivos de las otras disponibles). Dicho de otro modo, se busca de las siguiente formas:
+  * `NombreJuego.ext`
+  * `NombreJuego\XXX.ext`
+  * `NombreJuego.zip\XXX.ext`
+
+## Gestor de juegos ##
+* Cada grupo muestra el icono del sistema al que pertenece. Como se pueden listar todos los sistema simultánemente se necesita para poder diferenciar los que tienen mismo nombre.
+* Posibilidad de crear grupos nuevos en el editor de juegos (de hecho, ahora editor de grupos y de juegos son cosas distintas; aunque el primero está includo en el segundo).
   
 
 # Emuteca 0.7.0.XX Beta #
