@@ -1,23 +1,27 @@
 Cada sistema es un mundo, y como tal para su emulación se requieren un tratamiento y estructura distinto para cada uno de ellos, lo cuál dificulta la tarea de hacer una generalización sencilla a través de un interfaz para gestionarlos todos como es la intención de Emuteca.
 
-Por poner un ejemplo muy sencillo para que se vea claramente, no es lo mismo: una videoconsola de cartuchos que una recreativa. Aunque básicamente requieren lo mismo (emulador + juegos + a veces BIOS), la organización difiere totalmente.
-En una videoconsola (de cartuchos) cada juego normalmente es un solo fichero,
-mientras que en la recreativa cada juego se trata de un conjunto de archivos
-(cada uno con un tamaño, nombre.ext y CRC32 específico) dentro de una carpeta
-o zip con un nombre clave para el juego.
-
-Por tanto, ahora paso a comentar cual creo que es la mejor forma de tratar
-cada tipo de sistema para su uso con Emuteca.
-
-NOTA: Cuando digo: "La carpeta 'nombre' del sistema", me refiero a una de las
-carpetas que se crean cuando se usa el botón de autoconfigurar en el Gestor de
-Sistemas.
+No es lo mismo la configuración necesaria para una consola que usa cartuchos que para MAME o un ordenador que usa cassettes. Por tanto, voy comentar cual creo que es la mejor forma de tratar cada tipo de sistema para su uso con Emuteca.
 
 ## Sistemas de cartuchos ##
 
 En este tipo de sistema tenemos la siguiente situación:
-  * 1 juego = 1 fichero
+
+* 1 juego = 1 fichero
   
+Se trata del tipo de sistema más básico y sencillo. A no ser que el emulador del sistema tenga alguna restricción, no debería haber ningún problema (luego se indicarán para algunos posibles soluciones a algunas limitaciones).
+
+La **organización de los juegos** realmente da igual; lo ejecutará con el emulador correspondiente (si es necesario, descomprimiendo el fichero con anterioridad y borrándolo después).
+
+En cierto modo, tener los juegos comprimidos por grupos es tan sólo una recomendación.
+
+Para la **exportación/importación de datos** es posible usar SHA1 por su consistencia.
+
+En caso de tener los grupos comprimidos, hay que configurar el emulador para que guarde las partidas en una carpeta aparte (Por ejemplo, a carpeta "Saves" del sistema), Ya que Emuteca borrará la carpeta temporal al salir.
+
+
+
+_(A partir de aquí este documento está por repasar)_
+
 Es decir, tan solo se necesita tener el emulador correspondiente y el fichero
 para poder jugar. No se crea ni modifica ningún fichero (por algo son lo que
 literalmente se llama ROM), excluyendo las partidas guardadas.
@@ -30,14 +34,16 @@ En este caso se puede usar Emuteca tal y como ha sido concebida, por ejemplo:
 Y todo debería ir como la seda.
 
 Resumiendo:
-  * ROMS pueden estar comprimidas e incluso agrupadas, aunque no es obligatorio.
+
+* ROMS pueden estar comprimidas e incluso agrupadas, aunque no es obligatorio.
   
-Para la exportación/importación de datos es posible usar SHA1/CRC32 por su consistencia.
+
 
 Pero hay una serie de detalles a tener en cuenta:
-  * Hay que asegurarse de configurar el emulador para que las **partidas guardadas lo hagan en una carpeta diferente a dónde se encuentre el juego**, porque la carpeta temporal se borrará. Normalmente se suele hacer una carpeta dentro del propio emulador, pero a veces varios emuladores son compatibles entre sí y posiblemente sea mejor usar la carpeta "Saves" dentro del sistema (Ojo, solo lo que son partidas guardadas dentro del juego, no los estados del emulador llamados "savestates"). En un futuro puede que añada la posibilidad de renombrar estos archivos (ya que muchos emuladores leen esta memoria en base al nombre del archivo de la ROM, muy similar a lo que hace Emuteca con las imágenes).
-  * En algunos sistemas se tiene que los emuladores tienen una lista de juegos propia (N64) o que directamente no tiene un parámetro para ejecutar el juego desde la línea de comandos (WinAPE usándolo para los cartuchos de Amstrad GX4000). Este caso, lo mejor es configurar que el archivo temporal dónde se descomprimirán sea una carpeta conocida, para ese fin es la carpeta "Temp" del sistema. En el caso de la N64 también habrá que configurar dicha carpeta como directorio base para que lo liste.
-  * Si el sistema tiene diferentes extensiones, mejor dicho formatos de archivos equivalentes, lo mejor es atenerse a uno solo, pero esto es un consejo.
+
+* Hay que asegurarse de configurar el emulador para que las **partidas guardadas lo hagan en una carpeta diferente a dónde se encuentre el juego**, porque la carpeta temporal se borrará. Normalmente se suele hacer una carpeta dentro del propio emulador, pero a veces varios emuladores son compatibles entre sí y posiblemente sea mejor usar la carpeta "Saves" dentro del sistema (Ojo, solo lo que son partidas guardadas dentro del juego, no los estados del emulador llamados "savestates"). En un futuro puede que añada la posibilidad de renombrar estos archivos (ya que muchos emuladores leen esta memoria en base al nombre del archivo de la ROM, muy similar a lo que hace Emuteca con las imágenes).
+* En algunos sistemas se tiene que los emuladores tienen una lista de juegos propia (N64) o que directamente no tiene un parámetro para ejecutar el juego desde la línea de comandos (WinAPE usándolo para los cartuchos de Amstrad GX4000). Este caso, lo mejor es configurar que el archivo temporal dónde se descomprimirán sea una carpeta conocida, para ese fin es la carpeta "Temp" del sistema. En el caso de la N64 también habrá que configurar dicha carpeta como directorio base para que lo liste.
+* Si el sistema tiene diferentes extensiones, mejor dicho formatos de archivos equivalentes, lo mejor es atenerse a uno solo, pero esto es un consejo.
 
 ## Recreativas ##
 Las recreativas tienen el siguiente panorama:
