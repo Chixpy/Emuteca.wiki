@@ -1,8 +1,8 @@
 En este documento se indicará como configurar el sistema para arcades usando MAME. Puesto que los demás emuladores usan un sistema similar ciertamente también es aplicable.
 
-##Configuración básica##
+## Configuración básica ##
 
-###Requisitos###
+### Requisitos ###
 
 Usando el sistema preconfigurado *Misc: Arcade*, para configurar este sistema hay que hacer tener los siguientes requisitos:
 
@@ -14,7 +14,7 @@ Las BIOS, si se desea, pueden estar en una carpeta aparte (obviamente, con MAME 
 
 Básicamente, esta es la forma más común que se tiene generalmente. Está bien pegar un repaso a las ROMs con ClearMAMEPro o alguno similar para asegurarse que todo está correctamente.
 
-###Añadiendo juegos###
+### Añadiendo juegos ###
 
 Una vez cumplido lo anterior, para añadir los juegos a Emuteca:
 
@@ -32,14 +32,12 @@ Una vez cumplido lo anterior, para añadir los juegos a Emuteca:
 * Como el listado de los archivos queda muy feo, lo siguiente consiste en importar la base de datos de MAME que hay en la carpeta *databases*...![Imagen del formulario para importar datos Misc: Arcade](img/0_8/MiscArcadeImportData.png)
   * Sin embargo, si la base de datos no se corresponde con la versión de las ROMs usada hay que crear una nueva base de datos con el ejecutable de MAME que se tenga, tal y como se explica más adelante.
 
-###Antes de finalizar...###
-
-... unos detalles a tener en cuenta.
+### Detalles a tener en cuenta ###
 
 En Emuteca no existe el concepto de padre como en MAME; sino que son grupos de juegos con sus distintas versiones. Por tanto, la ROM padre se lista como una versión más sin destacarla.
 
 Emuteca, desde la versión 0_8, **NO** soporta la búsqueda de imagenes, texto y demás multimedia que estén dentro de un único zip y suele ser bastante común que se tenga de esta forma. Esto es así por ser muy lento si se usa junto a los otros métodos de búsqueda que tiene Emuteca. Por tanto estos deben estar descomprimidos, pudiendo estar cada juego en carpetas separadas (que como guarda las capturas MAME por defecto).
 
-También respecto e esto, a diferencia de otros Front-End, Emuteca soporta asignar varias imágenes tanto a un grupo (juego) como a una versión. Esto hace que en algunos packs de imágenes, vamos a poner por ejemlo *Bosses*, las imágenes que pueden corresponder a un juego (y todas sus versiones) estén repartidos entre todas las versiones hijo, cuando en Emuteca se pueden asignar todas a un mismo juego.
+También respecto a esto, a diferencia de otros Front-End, Emuteca soporta asignar varias imágenes tanto a un grupo (juego) como a una versión. Esto hace que en algunos packs de imágenes, vamos a poner por ejemlo *Bosses*, las imágenes que pueden corresponder a un juego (y todas sus versiones) estén repartidos entre todas las versiones hijo (un *boss* por hijo), cuando en Emuteca se pueden asignar todas a un mismo juego.
 
 
