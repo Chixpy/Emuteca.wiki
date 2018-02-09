@@ -2,6 +2,8 @@ Cada sistema es un mundo, y como tal para su emulación se requieren un tratamie
 
 No es lo mismo la configuración necesaria para una consola que usa cartuchos que para MAME o un ordenador que usa cassettes. Por tanto, voy comentar cual creo que es la mejor forma de tratar cada tipo de sistema para su uso con Emuteca.
 
+* [Arcade (MAME)](v0_8-Arcade-Config)
+
 ## Sistemas de cartuchos ##
 
 En este tipo de sistema tenemos la siguiente situación:
@@ -16,7 +18,7 @@ En cierto modo, tener los juegos comprimidos por grupos es tan sólo una recomen
 
 Para la **exportación/importación de datos** es posible usar SHA1 por su consistencia.
 
-En caso de tener los grupos comprimidos, hay que configurar el emulador para que guarde las partidas en una carpeta aparte (Por ejemplo, a carpeta "Saves" del sistema), Ya que Emuteca borrará la carpeta temporal al salir.
+En caso de tener los grupos comprimidos, hay que configurar el emulador para que guarde las partidas en una carpeta aparte (Por ejemplo, a carpeta "Saves" del sistema), ya que Emuteca borrará la carpeta temporal al salir.
 
 
 
@@ -45,56 +47,6 @@ Pero hay una serie de detalles a tener en cuenta:
 * En algunos sistemas se tiene que los emuladores tienen una lista de juegos propia (N64) o que directamente no tiene un parámetro para ejecutar el juego desde la línea de comandos (WinAPE usándolo para los cartuchos de Amstrad GX4000). Este caso, lo mejor es configurar que el archivo temporal dónde se descomprimirán sea una carpeta conocida, para ese fin es la carpeta "Temp" del sistema. En el caso de la N64 también habrá que configurar dicha carpeta como directorio base para que lo liste.
 * Si el sistema tiene diferentes extensiones, mejor dicho formatos de archivos equivalentes, lo mejor es atenerse a uno solo, pero esto es un consejo.
 
-## Recreativas ##
-Las recreativas tienen el siguiente panorama:
-  * Un juego = Un número variable de archivos, cada uno con un nombre.ext, tamaño y CRC32 específicos, todos ellos en una carpeta con nombre clave específico (aunque en verdad se dan otras macedonias)
-  * Para ejecutarlo tan solo se requiere el nombre de la carpeta.
-  * Por suerte la carpeta puede ser comprimida en un zip que conserve el nombre.
-Bueno, pues este sistema es muy complejo debido a la cantidad de posibilidades,
-e incluso se puede hacer un experimento que luego comentaré.
-
-Lo ideal es dejarlo como está, a no ser que se tengan juegos padre e hijo en el
-mismo zip ("merged / no split" que se llama), aunque una pasada con el
-ClrMAMEPro nunca viene mal XD.
-
-Aquí la idea consiste en tratar los archivos zip como si se trataran un cartucho
-ya descomprimido y no complicarse más, atendiendo a sus características
-especiales.
-  * Extensiones: zip (Que especificarlo expresamente)
-  * No usar SHA1/CRC32, se ha de usar el nombre del fichero como clave.
-  * No buscar dentro de los comprimidos (lo que queremos es el zip externo, sino lo que haría sería buscar archivos .zip dentro de los archivos comprimidos para extraerlo)
-Basicamente lo que estamos haciendo es hacer que Emuteca se comporte como si
-tuvieramos los juegos ya descomprimidos.
-
-Para importar el nombre y la relación entre los juegos hay una herramienta
-específica para ello (usando el ejecutable de MAME) que crea un archivo para
-importar con esa información, lamentablemente no saco
-ni la compañía ni el año y como remedio cutre se puede usar un archivo de
-datos exportado anteriormente en los que se haya puesto a mano.
-
-Con esto se consigue una estructura muy similar a lo que tienen los interfaces
-gráficos de MAME, salvo una diferencia lo que se considera un juego padre en
-Emuteca es considerado como cualquier otro (aunque las familias tengan el
-nombre del juego padre).
-
-Otra cosilla, es que el nombre de los ficheros multimedia para las familias
-(por defecto) es el nombre clave del que se considera juego padre. Así se pueden
-aprovechar las capturas tal y como las usan los interfaces específicos de MAME.
-Así que mejor no cambiarlo con la herramienta para cambiar el nombre del fichero
-usado para las familias basándose en el nombre real del juego.
-
-Para la llamada al emulador se usará %ROMNAMENOEXT% ya que se trata de la clave
-para que busque el juego y santas pascuas.
-
-EXPERIMENTO: Una idea extraña que puede ser realizada sería comprimir los
-juegos de una misma familia en un 7z y hacer que Emuteca descomprima todos los
-ficheros de dentro del 7z antes de llamar al emulador (tienen que ser todos para
-asegurarse de que también lo hace el padre). Además, ahora que normalmente están
-separadas, las BIOS ya deberían encontrarse descomprimidas (y mejor en un
-directorio aparte). Como haciendo esto no se gana (que yo sepa) mucho espacio, y
-lo que hace es ralentizar más aún el lanzamiento del juego, además del tiempo
-que se debe emplear para preparalo; entonces la verdad es que no merece mucho la
-pena.
 
 ## Ordenadores, sistemas de disco o casetes ##
 Bueno, comienzan los problemas, pero no son muy serios. Para empezar, aclarar
