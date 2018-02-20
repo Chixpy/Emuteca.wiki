@@ -2,50 +2,39 @@ Cada sistema es un mundo, y como tal para su emulación se requieren un tratamie
 
 No es lo mismo la configuración necesaria para una consola que usa cartuchos que para MAME o un ordenador que usa cassettes. Por tanto, voy comentar cual creo que es la mejor forma de tratar cada tipo de sistema para su uso con Emuteca.
 
+En esta página se intentará explicar el funcionamiento genéral de Emuteca. Para más detalles sobre las particularidades de cada tipo de sistema puedes visitar las siguientes páginas:
+
+* [Sistemas de cartuchos](v0_8-Cart-Config)
+* [Sistemas de disco o cassete](v0_8-Cart-Config)
 * [Arcade (MAME)](v0_8-Arcade-Config)
+* [Mapas de Doom (II) / Heretic / Hexxen / Strife](v0_8-Doom-Config)
+* [Mapas de Quake](v0_8-Quake-Config)
 
-## Sistemas de cartuchos ##
+## Emuladores ##
 
-En este tipo de sistema tenemos la siguiente situación:
+Aunque esta pagina sea para explicar las generalidades de los sistemas, antes vamos a tocar un poco el concepto de los emuladores.
 
-* 1 juego = 1 fichero
-  
-Se trata del tipo de sistema más básico y sencillo. A no ser que el emulador del sistema tenga alguna restricción, no debería haber ningún problema (luego se indicarán para algunos posibles soluciones a algunas limitaciones).
+Para Emuteca, un emulador es una orden a ejecutar para arrancar el juego. Para no liarnos vamos a llamar "emulador" a cada entrada del gestor de emuladores y "programa" al ejecutable del emulador en sí mismo.
 
-La **organización de los juegos** realmente da igual; lo ejecutará con el emulador correspondiente (si es necesario, descomprimiendo el fichero con anterioridad y borrándolo después).
+El caso más sencillo es..., que no haya programa, por ejemplo con el sistema y emulador Windows. Dicho de otra forma, que Emuteca diga al S.O. que ejecute o abra el archivo del juego con la aplicación asociada. Pero esto es una excepción.
 
-En cierto modo, tener los juegos comprimidos por grupos es tan sólo una recomendación.
+Lo normal es que se cree un emulador en Emuteca para cada programa diferente que se vaya a usar. De forma general, se configura el ejecutable con los parámetros que hay que pasarle para que autoarranque el juego y to correcto. Sin embargo, se nos puede plantear un problema: Que el programa soporte varios sistemas (Mednafen) o que requiera unos parámetros diferentes para cada tipo de soporte diferente (Amstrad CPC) que tiene el sistema emulado.
 
-Para la **exportación/importación de datos** es posible usar SHA1 por su consistencia.
+En este caso, a no ser que el propio programa tenga un sistema de autodetección, hay que tratar cada uno de los casos como si se tratasen emuladores diferentes, aunque el ejecutable sea el mismo diferenciandose sólamente en los parámetros.
 
-En caso de tener los grupos comprimidos, hay que configurar el emulador para que guarde las partidas en una carpeta aparte (Por ejemplo, a carpeta "Saves" del sistema), ya que Emuteca borrará la carpeta temporal al salir.
+Esto de entrada, nos pone una especie de limitación en los sistemas: Si un sistema tiene varios tipos de soporte (p.e. Amstrad CPC+: Cartucho, Cassete y disco), el sistema hay que dividirlo por cada tipo de soporte. Esta limitación sólo puede ser evitada si el programa usa los mismos parámetros para todos los tipos de archivos... 
 
+Para poder eliminar esa limitación, en un futuro, se quiere que Emuteca pueda asociar unas extensiones específicas para cada emulador y si el que está seleccionado no las soporta elija uno de los que sí. Aunque no está implementado.
 
+## Sistemas ##
 
-_(A partir de aquí este documento está por repasar)_
+En general, y para todos los sistemas, lo más recomendable es tener separados los programas emuladores respecto a los datos y juegos de los sistemas. De esta forma se pueden varios emuladores para un mismo sistema de forma independiente que puedan acceder a esos datos y juegos.
 
-Es decir, tan solo se necesita tener el emulador correspondiente y el fichero
-para poder jugar. No se crea ni modifica ningún fichero (por algo son lo que
-literalmente se llama ROM), excluyendo las partidas guardadas.
+Debido a lo explicado en el apartado anterior de emuladores, si un sistema tiene varios tipos de soporte es recomendable crear varios sistemas diferentes para cada tipo de soporte (Por ejemplo, *MSX (CAS)*, *MSX (ROM)*), cada uno soportando sus extensiones específicas para poder definir sus emuladores por separado. Aunque se pueden compartir los mismos directorios comunes para imágenes y demás.
 
-En este caso se puede usar Emuteca tal y como ha sido concebida, por ejemplo:
-  * Se pueden tener los juegos en carpeta comprimidos (o guardar todas las versiones de un mismo juego dentro de un zip/7z).
-  * Que descomprima solo ese juego en una carpeta temporal sistema.
-  * Ejecute el emulador correspondiente con el juego descomprimido.
-  * Y una vez se termine de jugar lo borre.
-Y todo debería ir como la seda.
-
-Resumiendo:
-
-* ROMS pueden estar comprimidas e incluso agrupadas, aunque no es obligatorio.
-  
+En algunos casos, también se pueden separar en sistemas diferentes a gusto del usuario. Hay gente que le gusta tener la Game Boy y la Game Boy Color por separado, por ejemplo... aunque Emuteca vienen unidos como uno solo.
 
 
-Pero hay una serie de detalles a tener en cuenta:
-
-* Hay que asegurarse de configurar el emulador para que las **partidas guardadas lo hagan en una carpeta diferente a dónde se encuentre el juego**, porque la carpeta temporal se borrará. Normalmente se suele hacer una carpeta dentro del propio emulador, pero a veces varios emuladores son compatibles entre sí y posiblemente sea mejor usar la carpeta "Saves" dentro del sistema (Ojo, solo lo que son partidas guardadas dentro del juego, no los estados del emulador llamados "savestates"). En un futuro puede que añada la posibilidad de renombrar estos archivos (ya que muchos emuladores leen esta memoria en base al nombre del archivo de la ROM, muy similar a lo que hace Emuteca con las imágenes).
-* En algunos sistemas se tiene que los emuladores tienen una lista de juegos propia (N64) o que directamente no tiene un parámetro para ejecutar el juego desde la línea de comandos (WinAPE usándolo para los cartuchos de Amstrad GX4000). Este caso, lo mejor es configurar que el archivo temporal dónde se descomprimirán sea una carpeta conocida, para ese fin es la carpeta "Temp" del sistema. En el caso de la N64 también habrá que configurar dicha carpeta como directorio base para que lo liste.
-* Si el sistema tiene diferentes extensiones, mejor dicho formatos de archivos equivalentes, lo mejor es atenerse a uno solo, pero esto es un consejo.
 
 
 ## Ordenadores, sistemas de disco o casetes ##

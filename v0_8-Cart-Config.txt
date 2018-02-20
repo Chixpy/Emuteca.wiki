@@ -1,0 +1,42 @@
+Se trata del tipo de sistema típico, básico y más natural para el que está adaptado Emuteca.
+
+Una versión de un juego es solo un fichero, sin más complicaciones. Además dicho fichero no es modificable (ROM). No confundir con sistemas que usan sistemas de cassete o disco, si bien lo habitual puede ser que se de esta situación, los sistemas que usan dicho tipo de soporte tienen la principal variación de que una versión pueden ser varias caras de uno o varios discos o cassetes, lo que le añade una vuelta de tuerca a como tratarlos.
+
+Por nombrar algunos:
+  
+A no ser que el emulador del sistema tenga alguna restricción, no debería haber ningún problema (luego se indicarán para algunos posibles soluciones a algunas limitaciones).
+
+La **organización de los juegos** realmente da igual; lo ejecutará con el emulador correspondiente (si es necesario, descomprimiendo el fichero con anterioridad y borrándolo después).
+
+En cierto modo, tener los juegos comprimidos por grupos es tan sólo una recomendación.
+
+Para la **exportación/importación de datos** es posible usar SHA1 por su consistencia.
+
+En caso de tener los grupos comprimidos, hay que configurar el emulador para que guarde las partidas en una carpeta aparte (Por ejemplo, a carpeta "Saves" del sistema), ya que Emuteca borrará la carpeta temporal al salir.
+
+
+
+_(A partir de aquí este documento está por repasar)_
+
+Es decir, tan solo se necesita tener el emulador correspondiente y el fichero
+para poder jugar. No se crea ni modifica ningún fichero (por algo son lo que
+literalmente se llama ROM), excluyendo las partidas guardadas.
+
+En este caso se puede usar Emuteca tal y como ha sido concebida, por ejemplo:
+  * Se pueden tener los juegos en carpeta comprimidos (o guardar todas las versiones de un mismo juego dentro de un zip/7z).
+  * Que descomprima solo ese juego en una carpeta temporal sistema.
+  * Ejecute el emulador correspondiente con el juego descomprimido.
+  * Y una vez se termine de jugar lo borre.
+Y todo debería ir como la seda.
+
+Resumiendo:
+
+* ROMS pueden estar comprimidas e incluso agrupadas, aunque no es obligatorio.
+  
+
+
+Pero hay una serie de detalles a tener en cuenta:
+
+* Hay que asegurarse de configurar el emulador para que las **partidas guardadas lo hagan en una carpeta diferente a dónde se encuentre el juego**, porque la carpeta temporal se borrará. Normalmente se suele hacer una carpeta dentro del propio emulador, pero a veces varios emuladores son compatibles entre sí y posiblemente sea mejor usar la carpeta "Saves" dentro del sistema (Ojo, solo lo que son partidas guardadas dentro del juego, no los estados del emulador llamados "savestates"). En un futuro puede que añada la posibilidad de renombrar estos archivos (ya que muchos emuladores leen esta memoria en base al nombre del archivo de la ROM, muy similar a lo que hace Emuteca con las imágenes).
+* En algunos sistemas se tiene que los emuladores tienen una lista de juegos propia (N64) o que directamente no tiene un parámetro para ejecutar el juego desde la línea de comandos (WinAPE usándolo para los cartuchos de Amstrad GX4000). Este caso, lo mejor es configurar que el archivo temporal dónde se descomprimirán sea una carpeta conocida, para ese fin es la carpeta "Temp" del sistema. En el caso de la N64 también habrá que configurar dicha carpeta como directorio base para que lo liste.
+* Si el sistema tiene diferentes extensiones, mejor dicho formatos de archivos equivalentes, lo mejor es atenerse a uno solo, pero esto es un consejo.
