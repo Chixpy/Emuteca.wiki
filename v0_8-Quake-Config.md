@@ -22,4 +22,4 @@ Además hay que tener en cuenta que hay que adaptar a mano la línea de parámet
 
 Lo habitual es encontrar los mapas de Quake .bsp junto a un .txt dónde se incluye la información del mapa. Se puede definir el directorio para los textos de información el mismo dónde están los juegos... pero lo recomendable sería mover dichos archivos a un directorio dedicado a ello como en otros sistemas (*Text/Info*).
 
-Bueno, pues por el momento solo se han comentado *mapas* en general. ¿Que pasa con los otros tipos de archivos que modifican otras cosas? Bueno, pues no se ha investigado asunto... y también hay que mirar lo de los mods (ctf y demás)... etc, etc.
+Bueno, pues por el momento solo se han comentado *mapas* en general. ¿Que pasa con los otros tipos de archivos que modifican otras cosas? Bueno, pues no se ha investigado asunto... y también hay que mirar lo de los mods, bots, ... etc, etc.

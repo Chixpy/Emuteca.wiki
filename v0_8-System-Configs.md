@@ -4,11 +4,14 @@ No es lo mismo la configuración necesaria para una consola que usa cartuchos qu
 
 En esta página se intentará explicar el funcionamiento genéral de Emuteca. Para más detalles sobre las particularidades de cada tipo de sistema puedes visitar las siguientes páginas:
 
-* [Sistemas de cartuchos](v0_8-Cart-Config)
-* [Sistemas de disco o cassete](v0_8-Cart-Config)
-* [Arcade (MAME)](v0_8-Arcade-Config)
-* [Mapas de Doom (II) / Heretic / Hexxen / Strife](v0_8-Doom-Config)
-* [Mapas de Quake](v0_8-Quake-Config)
+* [Sistemas de cartuchos](v0_8-Cart-Config): Atari 2600, NES, MegaDrive, etc.
+* [Sistemas de disco o cassete](v0_8-Disk-Config): Spectrum, Commodore 64, etc.
+* [Sistemas de disco óptico](v0_8-CD-Config): PSX, Dreamcast, PS2, Wii, etc.
+* [Juegos de Windows](v0_8-Windows-Config).
+* [Arcade (MAME)](v0_8-Arcade-Config): Ciertamente es aplicable, en parte, a Final Burn Alpha y otros emuladores.
+* [Mapas de Doom](v0_8-Doom-Config): Aplicable también sus derivados Doom II, Heretic, Hexxen y Strife.
+* [Mapas de Quake](v0_8-Quake-Config): Quake tiene una forma diferente de funcionar de Doom. 
+* [Mapas de Duke Nukem 3D](v0_8-Duke-Nukem-3D-Config): Quake tiene una forma diferente de funcionar de Doom. 
 
 ## Emuladores ##
 
@@ -37,57 +40,13 @@ En algunos casos, también se pueden separar en sistemas diferentes a gusto del 
 
 
 
-## Ordenadores, sistemas de disco o casetes ##
-Bueno, comienzan los problemas, pero no son muy serios. Para empezar, aclarar
-que no me refiero a CD-ROM (Eso lo vamos a dar de comer aparte).
 
-Un juego deja de ser necesariamente un único archivo:
-  * Un juego: 1 o más discos/casetes (a partir de ahora solo diré "discos")
-  * Un disco: 1 o 2 caras = 1 o 2 archivos
-  * Guardar partidas: 1 o más discos, cabiendo la posibilidad de que se modifique el contenido de los discos del juego
-  * Si el juego se compone de varios discos puede que solo uno sea diferente en una versión distinta (por ejemplo, si tiene un "trainer" o crack puede que solo cambie el primero)
-La consistencia de este tipo de imágenes me deja serias dudas pero vamos a
-suponerla, lo mejor es usar GoodTools (o TOSEC + ClrMAMEPro) + GoodMerge. GoodMerge habiendo usado TOSEC + ClrMAMEPro no es tan efectivo juntando
-versiones (si cambian el título) pero ayuda bastante y en general debería ir
-bien todo.
 
-Las partidas guardadas serían el único pero ya que si modifican algún disco
-del juego en sí además de que el CRC32 haya cambiado si es un archivo que ha
-sido descomprimido Emuteca lo borrará..., por tanto hay que guardarlo en otra
-carpeta ("Guardadas"). El cómo hacerlo mientras está ejecutándose el emulador
-dependerá de la situación. :P
 
-Por lo demás no debería haber ningún problema, excepto que el número de juegos
-será incorrecto ya que cuenta cada archivo como un juego.
 
-## Sistemas que usan CD-ROM/DVD ##
-Bien, aquí se nos plantean dos problemas:
-  * El tamaño de archivos
-  * Los .cue y .mds no son nada consistentes en CRC32 (dependen del nombre del .bin o .mdf asociado)
-Y aún así los .iso, .bin y .mdf tampoco los veo tan consistentes...
 
-El tamaño. Bueno, pues como Emuteca está escrita en Delphi 7 lee mal el
-tamaño de cualquier archivo de más de 2GB (y no sé si con más de 4GB
-morirá...), pero esto no es una cosa que os interese inicialmente, sino que al
-actualizar la lista de archivos se puede tirar un par de eternidades en hallar
-en CRC32 (aunque a partir de 0.6 se puede decidir el tamaño a partir del cual
-no calcular el CRC32), y un rato en la descompresión del archivo. Por tanto, no
-usar CRC32 y pensarse si tener los juegos comprimidos merece la pena (y ya nos
-da igual si los cue o los mds son inconsistentes). Eso sí, cada juego en su
-propio comprimido si no quieres celebrar 3 Navidades antes de poder empezar a
-jugar...
 
-Por tanto, lo ideal sería que el nombre del ficheros sea lo que tenga
-consistencia y aquí cada uno puede optar o por usar un nombre clave (por
-ejemplo para la PlayStation, llamarlos SLESXXXX) o usar un nombre descriptivo.
-OJO al modificar el nombre de un .bin o un .mdf, ya que entonces hay que editar
-el .cue o el .mds asociado (el .cue no creo que haya problema con el Bloc de
-Notas vale, pero el mds...)
 
-Teóricamente las extensiones a buscar deberían ser .cue, .mds e .iso, y por
-tanto los .bin o .mdf no haría falta cabiarle el nombre (por si tienes miedo
-a estropearlo) pero lamentablemente algunos emuladores solo reconocen los .bin
-o .mdf a pelo...
 
 ## Ejecutables MSDOS (DosBox/Aeon/ScummVM) ##
 Se puede hacer algo pero hay que prepararlo bien y mirar cada caso...

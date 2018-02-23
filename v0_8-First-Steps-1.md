@@ -3,7 +3,7 @@
 Esta página es una miniguía para cagaprisas que quieren probar el programa de
 forma rápida, con el mínimo esfuerzo en la configuración para que funcione.
 
-#Instalación de Emuteca#
+## Instalación de Emuteca ##
 
 Bueno, realmente lo primero que hay que hacer es [descargar Emuteca](https://github.com/Chixpy/Emuteca/releases). 
 
@@ -11,4 +11,8 @@ Una vez descargado la instalación de Emuteca consiste simplemente en descomprim
 
 Para más detalles: [Instalación](v0_8-Installation)
 
-#Primera ejecución#
+## Primera ejecución ##
+
+En la primer ejecución (o cuando no haya ningún sistema activo), el primer formulario que se presentará será el Gestor de Sistemas. De esta forma se podrán activar y configurar inicialmente los sistemas que se quieran tener.
+
+De todas formas, se puede cambiar en cualquier momento a través del mencionado Gestor de Sistemas.
