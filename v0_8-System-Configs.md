@@ -11,7 +11,8 @@ En esta página se intentará explicar el funcionamiento genéral de Emuteca. Pa
 * [Arcade (MAME)](v0_8-Arcade-Config): Ciertamente es aplicable, en parte, a Final Burn Alpha y otros emuladores.
 * [Mapas de Doom](v0_8-Doom-Config): Aplicable también sus derivados Doom II, Heretic, Hexxen y Strife.
 * [Mapas de Quake](v0_8-Quake-Config): Quake tiene una forma diferente de funcionar de Doom. 
-* [Mapas de Duke Nukem 3D](v0_8-Duke-Nukem-3D-Config): Quake tiene una forma diferente de funcionar de Doom. 
+* [Mapas de Duke Nukem 3D](v0_8-Duke-Nukem-3D-Config).
+* [Flash Player](v0_8-Flash-Player-Config).
 
 ## Emuladores ##
 

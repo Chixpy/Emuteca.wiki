@@ -1,0 +1,1 @@
+En este directorio se encuentran las páginas de la wiki de github para Emuteca para su facilitar su edición.

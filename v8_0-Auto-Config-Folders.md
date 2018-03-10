@@ -53,14 +53,14 @@ La primera línea es ignorada, ya que tan sólo es una cabecera.
 La estructura de las siguientes, son tres valores separados por comas:
 
 1. Nombre de la carpeta: Si se quieren crear subcarpetas tan solo hay que escribir la ruta relativa, *Carpeta/Subcarpeta/Subsubcarpeta*.
-* Clave del tipo de carpeta donde asignarla: Un caracter que indica el tipo de contenido que tendra esa carpeta y dónde asignarla. Puede ser:
+2. Clave del tipo de carpeta donde asignarla: Un caracter que indica el tipo de contenido que tendra esa carpeta y dónde asignarla. Puede ser:
   * **Vacío**: Crear la carpeta, pero no asignar a ningún sitio.
   * **c**: Carpeta dónde se buscarán los iconos del juegos/software/versiones. Solo puede haber una carpeta de este tipo.
   * **i**: Carpeta de imágenes del software, y por tanto se añadirá a las capetas de imágenes del sistema.
   * **m**: Carpeta de música del software, y por tanto se añadirá a las capetas de música del sistema.
   * **t**: Carpeta de textos del software, y por tanto se añadirá a las capetas de textos del sistema.
   * **v**: Carpeta de vídeos del software, y por tanto se añadirá a las capetas de vídeos del sistema.
-* Título de la carpeta: Nombre que se mostrará para las imágenes de esa carpeta.
+3. Título de la carpeta: Nombre que se mostrará para las imágenes de esa carpeta.
 
 Es recomendable que todos los campos estén entrecomillados con dobles comillas ("), aunque solo es requerido si el campo tiene espacios o comas.
   
