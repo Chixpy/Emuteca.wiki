@@ -4,9 +4,9 @@ Herramientas usadas para compilar Emuteca v0.8.0.104 en adelante ([Ver para otra
 
 [Página principal de Lazarus](http://www.lazarus.freepascal.org/)
 
-La versiones usada de Lazarus es la 1.8.0RC5, aunque puede que sea actualizado mientras desarrollo.
+La versión de Lazarus inicialmentefue la 1.8.0RC5, aunque puede que sea actualizado mientras desarrollo. A 17 de abril de 2018 se está usando la versión 1.8.2
 
-## VirtualTreeView ##
+### VirtualTreeView ###
 
 [Versión 5 portada a Lazarus](https://github.com/blikblum/VirtualTreeView-Lazarus.git), la rama lazarus_v5. 
 
@@ -33,19 +33,7 @@ Cuando termine tendrás la nueva paleta de componentes de VirtualTreeView.
 
 NOTA: Posblemente cuando se actualice Lazarus para que use FPC 3.1, este componente se actualizará a la version 6.
 
-## Pascal Script ##
-
-[Extraida del repositorio oficial](https://github.com/remobjects/pascalscript.git). 
-
-La versión exacta usada está añadida como submódulo de sólo lectura (Check-Out) en la carpeta `PascalScript`.
-
-Lazarus incluye una versión antigua de Pascal Script, por que la necesita para ciertos componentes que trae por defecto.
-
-Esto complica la instalación dentro de Lazarus, así que este paquete es usado directamente desde el proyecto de Emuteca y desde el mismo directorio donde se encuentra el submódulo de GIT.
-
-Esto tiene un problema; y es que al intentar mostrar un formulario por primera vez, Lazarus muestra un aviso indicando una duplicidad de componentes y que si se quiere instalar. Ante esto tan solo hay indicarle que **no queremos instalarlo** y que continue cargando el formlario. Lamentablemente, esto sucede cada vez que abrimos un formulario.
-
-## PasDoc ##
+### PasDoc ###
 
 [Página principal de PasDoc](http://pasdoc.sipsolutions.net/)
 
@@ -54,5 +42,21 @@ Esto tiene un problema; y es que al intentar mostrar un formulario por primera v
 
 Al igual que a partir de la v0.7 es utilizado para la documentación técnica de código fuente. No interviene en el proceso de compilación, pero explica el porqué del formato usado en los comentarios.
 
-# Un poco de historia #
+## Cosas que dejaros de ser necesarias ##
+
+### Pascal Script ###
+
+Se sigue usando, pero era usada como dependencia externa hasta el 17 de abril de 2018, cuando se ha cambiado a Lazarus 1.8.2 en el cual se ha actualizado a la versión de GIT.
+
+[Extraida del repositorio oficial](https://github.com/remobjects/pascalscript.git). 
+
+La versión exacta usada estaba añadida como submódulo de sólo lectura (Check-Out) en la carpeta `PascalScript`.
+
+Lazarus incluía una versión antigua de Pascal Script, porque la necesita para ciertos componentes que trae por defecto.
+
+Esto complicaba la instalación dentro de Lazarus, así que este paquete es usado directamente desde el proyecto de Emuteca y desde el mismo directorio donde se encuentra el submódulo de GIT.
+
+Esto tenía un problema; y es que al intentar mostrar un formulario por primera vez, Lazarus muestra un aviso indicando una duplicidad de componentes y que si se quiere instalar. Ante esto tan solo hay indicarle que **no queremos instalarlo** y que continue cargando el formulario. Esto sucedía cada vez que abrimos un formulario.
+
+## Un poco de historia ##
 Si quieres conocer un poco la historia de todos estos cambios y la motivación visita: [Historia de compilado](Building-History)
