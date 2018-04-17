@@ -22,12 +22,12 @@ Para poder instalar este paquete además se necesita tener el paquete [LCL Exten
 Una vez se tienen los dos paquetes para poder intalar VirtualTreeView, hay que hacer lo siguiente:
 
 1. Copiar los archivos de los paquetes donde se quieran tener (puesto que se van a instalar de forma global para Lazarus)
-* Preferiblemente en un proyecto nuevo.
-* Abrir el paquete de LCL Extensions.
-* `Añadir al proyecto` (en el menú `Usar`).
-* Abrir el paquete de VirtualTreeView.
-* `Instalar` (en el menú `Usar`).
-* Recompilar Lazarus. 
+2. Preferiblemente en un proyecto nuevo.
+3. Abrir el paquete de LCL Extensions.
+4. `Añadir al proyecto` (en el menú `Usar`).
+5. Abrir el paquete de VirtualTreeView.
+6. `Instalar` (en el menú `Usar`).
+7. Recompilar Lazarus. 
 
 Cuando termine tendrás la nueva paleta de componentes de VirtualTreeView.
 
