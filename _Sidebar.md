@@ -9,7 +9,7 @@
 # Emuteca 0.8 #
 * [Inicio](v0_8-Home)
 * [Herramientas de compilación](v0_8-Building)
-* [Cofiguración de sistemas](v0_8-System-Configs)
+* [Configuración de sistemas](v0_8-System-Configs)
 
 # Emuteca 0.7 (y anteriores) #
 * [Inicio](v0_7-Home)

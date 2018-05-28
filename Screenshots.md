@@ -1,15 +1,8 @@
-Por si alguien tiene curiosidad en la evolución del programa y quiere ver el
-desarrollo de la siguiente versión.
+Por si alguien tiene curiosidad en la evolución del programa y quiere ver el desarrollo de la siguiente versión.
 
-Que conste que no soy fan de Batman, sino
-que debido a que antes de la  versión 5.0 los archivos adicionales no se podian
-extraer de un comprimido pues extraje todos los de ese juego para hacer las
-capturas XD XD.
+Que conste que no soy fan de Batman, sino que debido a que antes de la  versión 5.0 los archivos adicionales no se podian extraer de un comprimido pues extraje todos los de ese juego para hacer las capturas XD XD.
 
-Bueno, para no sobrecargar esta página de imágenes solo pondré las imagenes de
-la versión en desarrollo y la actual, las demás serán enlaces a las mismas. Las versiones 0.3.1 y
-anteriores estaban subidas a Geocities, pero como Yahoo cerró ese servicio
-fue cuando traje Emuteca aquí.
+Bueno, para no sobrecargar esta página de imágenes solo pondré las imagenes de la versión en desarrollo y la actual, las demás serán enlaces a las mismas. Las versiones 0.3.1 y anteriores estaban subidas a Geocities, pero como Yahoo cerró ese servicio fue cuando llevé Emuteca a Google Code y cuando cerró esto último a Github.
 
 Y por último aclarar que las imágenes están capturadas con el tamaño original
 de la ventana, por tanto en aquellas en las que en el formulario principal
@@ -17,7 +10,7 @@ están desplegados todos los paneles si se redimensiona en la lista de juegos
 se ven más cosas (es la que se adapta al tamaño de la ventana).
 
 # 0.8 #
-Todavía en fase de desarrollo pero funcional
+Todavía en fase de desarrollo pero es funcional.
 
 ![GameManager 0.8.0.106](img/0_8/GameManager%200_8_0_106.png)
 
