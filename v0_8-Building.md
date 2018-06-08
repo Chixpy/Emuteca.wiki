@@ -33,6 +33,29 @@ Cuando termine tendrás la nueva paleta de componentes de VirtualTreeView.
 
 NOTA: Posblemente cuando se actualice Lazarus para que use FPC 3.1, este componente se actualizará a la version 6.
 
+### TMPlayerControl ###
+
+**A partir del 8 de junio de 2018**
+
+[Página principal de TMPlayerControl](http://wiki.freepascal.org/TMPlayerControl)
+
+> (C) Mattias Gaertner (package maintainer), Michael Koecher, Mike Thompson
+> [Modified](http://svn.freepascal.org/svn/lazarus/trunk/COPYING.modifiedLGPL.txt) [LGPL](http://svn.freepascal.org/svn/lazarus/trunk/COPYING.LGPL.txt) (La misma que  FPC RTL y Lazarus LCL).
+
+Descargada directamente del SVN [Lazarus-CCR en SourceForge](https://sourceforge.net/projects/lazarus-ccr/).
+
+Para instalarlo:
+
+1. Copiar los archivos de los paquetes donde se quieran tener (puesto que se van a instalar de forma global para Lazarus).
+2. Preferiblemente crear un proyecto nuevo.
+3. Abrir el paquete de `mplayercontrollaz.lpk`.
+6. `Instalar` (en el menú `Usar`).
+7. Recompilar Lazarus. 
+
+Cuando termine tendrás TMPlayerControl en la pestaña Multimedia.
+
+Por otra parte, aunque no tenga que ver con el proceso de compilado, indicar que es usado el Mplayer oficial y tiene sus propias licencias (GPL pricipalmente)
+
 ### PasDoc ###
 
 [Página principal de PasDoc](http://pasdoc.sipsolutions.net/)
