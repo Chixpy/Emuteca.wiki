@@ -8,7 +8,7 @@ La versión que está en desarrollo actualmente vuelve estar comenzada desde cer
 En principio comenzó a ser desarrollada en CodeTyphon, pero posteriormente portada a Lazarus limpio con un par de módulos externos (que CodeTyphon incluía de serie).
 
 * [VirualTreeView para Lazarus](https://github.com/blikblum/VirtualTreeView-Lazarus.git), la rama _lazarus_v5_. Que hay que instalar en el propio Lazarus. Posiblemente si durante el desarrollo se actualiza Lazarus se pase a usar la versión 6 ya que esta requiere actualmente la versión Trunk de FPC.
-* [Pascal Script](https://github.com/remobjects/pascalscript.git), en su última versión, la que incluye Lazarus por defecto es antigua. Al ya estar incluido es más complicado "instalarla" en Lazarus, y por tanto tan solo se usa en el propio proyecto.
+* [TMPlayerControl](http://wiki.freepascal.org/TMPlayerControl). También ha de instalarse en el propio Lazarus... Y en un futuro posiblemente
   
 Ambos módulos están incluidos como submódulos (de sólo lectura) en GIT, para conocer la versión exacta usada.
   
@@ -33,16 +33,20 @@ Una de las ideas barajadas y probadas había sido poder agrupar juegos de distin
   * Por defecto en la carpeta `Systems` (antes se guardaban en `Data`).
   * Formato CVS (Comma Separated Values), aunque los grupos tienen la extensión .egl. Incluso de pueden abrir con cualquier hoja de cálculo, con su cabecera y todo (aunque no lo recomiendo...).
   * A cambio es mucho más rápida su lectura y escritura (unos 15 segundos para 50000 juegos y 15000 grupos, creo que me repito...).
-  * Ya no se usan .INI, para las bases de datos para exportar/importar.
+  * Ya no se usan .INI, para las bases de datos para exportar/importar. Sino CSV.
   * Ahora también se pueden hacer importaciones parciales, dicho de otro modo cambiar solo los valores de un campo dejando los otros como están (´@´ para señalar que no se debe modificar es campo).
+  * Al exportar se mantiene el contenido del archivo anterior.
 * Tras muchas pruebas y cambios de perspectiva, al final la estructura interna de organización no ha variado mucho, aunque más cohesionada (por ejemplo, desde un juego se puede acceder al grupo y sistema al que pertenece).
+* Los juegos pueden tener variables extra para poder pasarlas a los parámetros del emulador. Por ejemplo, el número de mapa en Doom.
 
 ## GUI ##
-* Los iconos de los grupos y juegos ya no se buscan bajo demanda, esto se hace en un proceso paralelo nada más arrancar. Esto posiblemente sea retocado para que _bajo demanda sean buscado por un proceso paralelo_.
+* Los iconos de los grupos y juegos ya no se buscan bajo demanda, esto se hace en un proceso paralelo nada más arrancar. Esto posiblemente sea retocado para que **bajo demanda** sean buscado por un proceso paralelo_.
 * Se ha quitado el buscar ficheros multimedia que esten de la forma `XXX.zip\NombreJuego.ext`. Es muy lento y entra en conflicto con la forma `NombreJuego.zip\XXX.ext` (Aunque realmente dicha búsqueda solo entraba en funcionamiento si no se encontraban archivos de las otras disponibles). Dicho de otro modo, se busca de las siguiente formas:
   * `NombreJuego.ext`
   * `NombreJuego\XXX.ext`
   * `NombreJuego.zip\XXX.ext`
+* Si un grupo sólo contiene un juego, el juego es mostrado directamente.
+* ¡Vídeos y Música! usando MPlayer como motor.
 
 ## Gestor de juegos ##
 * Cada grupo muestra el icono del sistema al que pertenece. Como se pueden listar todos los sistema simultánemente se necesita para poder diferenciar los que tienen mismo nombre.

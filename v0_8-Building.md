@@ -42,7 +42,7 @@ NOTA: Posblemente cuando se actualice Lazarus para que use FPC 3.1, este compone
 > (C) Mattias Gaertner (package maintainer), Michael Koecher, Mike Thompson
 > [Modified](http://svn.freepascal.org/svn/lazarus/trunk/COPYING.modifiedLGPL.txt) [LGPL](http://svn.freepascal.org/svn/lazarus/trunk/COPYING.LGPL.txt) (La misma que  FPC RTL y Lazarus LCL).
 
-Descargada directamente del SVN [Lazarus-CCR en SourceForge](https://sourceforge.net/projects/lazarus-ccr/).
+Descargada directamente del SVN [Lazarus-CCR en SourceForge](https://sourceforge.net/projects/lazarus-ccr/). Y debe ser insatlado en Lázarus.
 
 Para instalarlo:
 
@@ -54,7 +54,9 @@ Para instalarlo:
 
 Cuando termine tendrás TMPlayerControl en la pestaña Multimedia.
 
-Por otra parte, aunque no tenga que ver con el proceso de compilado, indicar que es usado el Mplayer oficial y tiene sus propias licencias (GPL pricipalmente)
+Por otra parte, aunque no tenga que ver con el proceso de compilado, indicar que es usado el Mplayer oficial y tiene sus propias licencias (GPL pricipalmente).
+
+NOTA: Tal vez en un futuro cree un componente propio que realice la misma tarea pero de forma personalizada.
 
 ### PasDoc ###
 
