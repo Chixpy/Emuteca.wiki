@@ -4,7 +4,10 @@ Herramientas usadas para compilar Emuteca v0.8.0.104 en adelante ([Ver para otra
 
 [Página principal de Lazarus](http://www.lazarus.freepascal.org/)
 
-La versión de Lazarus inicialmentefue la 1.8.0RC5, aunque puede que sea actualizado mientras desarrollo. A 17 de abril de 2018 se está usando la versión 1.8.2
+La versión de Lazarus fue inicialmentefue la 1.8.0RC5, aunque se ha ido actualizando mientras desarrollo. 
+
+* A 17 de abril de 2018 se está usando la versión 1.8.2
+* 26 de julio de 2018 se ha actualizado a 1.8.4
 
 ### VirtualTreeView ###
 

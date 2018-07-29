@@ -64,7 +64,9 @@ Problemas:
 ### Visual Pinball ###
 Esto... es un caos, versiones, versiones de versiones, librerías comunes, plugins por aquí, música por allá, PinMAME, etc...
 
-Lo único es ejecutar las mesas con `-play -"%ROM%"`.
+Lo único destacable por el momento es que para ejecutar las mesas se hace con los parámetros: `-play -"%ROM%"`.
+
+A partir de la versión 9, el ejecutable requiere derechos de administrador, saltando el UAC. Esto inicialmente impide que pueda ser usado por Emuteca, a no ser que se ejecute con dichos derechos.
 
 ### Future Pinball ###
 Estos en principio parece más organizado (al menos las que he visto), tratándose simplemente de un único fichero para cada mesa.
