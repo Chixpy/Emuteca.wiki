@@ -12,6 +12,17 @@ se ven más cosas (es la que se adapta al tamaño de la ventana).
 # 0.8 #
 Todavía en fase de desarrollo pero es funcional.
 
+Build 119: 
+
+* Los juegos con solo una versión se listan directamente
+* El panel derecho se pueden configurar (y se puede añadir vídeo y música)
+
+![GameManager 0.8.0.119](img/0_8/GameManager%200_8_0_119.png)
+
+Build 106:
+
+* Se pueden listar los juegos de todos los sistemas simultáneamente
+
 ![GameManager 0.8.0.106](img/0_8/GameManager%200_8_0_106.png)
 
 # 0.7.X #
