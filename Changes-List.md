@@ -19,7 +19,7 @@ Se ha revisado sobre todo la estructura interna con los siguientes objetivos:
 * Poder listar juegos de todos los sistemas simultáneamente.
 * Poder filtrar los juegos en base a etiquetas.
 * Independizar el funcionamiento interno respecto a la interfaz.
-  * Con posibilidad de desarrollar un entorno gráfico aparte del "editor" (¿Para la versión 1.0, tal vez? ).
+  * Con posibilidad de desarrollar un entorno gráfico (p. ej. con SDL) aparte del "editor" (¿Para la versión 1.0, tal vez? ).
 * Mayor modularización para evitar repetición de código e independencia sobre el conjunto.  
 
 Una de las ideas barajadas y probadas había sido poder agrupar juegos de distintos sistemas... pero no lo veo claro.
@@ -34,10 +34,11 @@ Una de las ideas barajadas y probadas había sido poder agrupar juegos de distin
   * Formato CVS (Comma Separated Values), aunque los grupos tienen la extensión .egl. Incluso de pueden abrir con cualquier hoja de cálculo, con su cabecera y todo (aunque no lo recomiendo...).
   * A cambio es mucho más rápida su lectura y escritura (unos 15 segundos para 50000 juegos y 15000 grupos, creo que me repito...).
   * Ya no se usan .INI, para las bases de datos para exportar/importar. Sino CSV.
-  * Ahora también se pueden hacer importaciones parciales, dicho de otro modo cambiar solo los valores de un campo dejando los otros como están (´@´ para señalar que no se debe modificar es campo).
+  * Ahora también se pueden hacer importaciones parciales, dicho de otro modo cambiar solo los valores de un campo dejando los otros como están (´@´ para señalar que no se debe modificar ese campo).
   * Al exportar se mantiene el contenido del archivo anterior.
 * Tras muchas pruebas y cambios de perspectiva, al final la estructura interna de organización no ha variado mucho, aunque más cohesionada (por ejemplo, desde un juego se puede acceder al grupo y sistema al que pertenece).
-* Los juegos pueden tener variables extra para poder pasarlas a los parámetros del emulador. Por ejemplo, el número de mapa en Doom.
+* Los juegos pueden tener variables extra para poder pasarlas a los parámetros del emulador. Por ejemplo, el número de mapa en Doom para poder ejecutarlo directamente.
+* Soporte, a ver si de manera definitiva, de nombres de archivo con caracteres que no son ANSI al descomprimir y ejecutar.
 
 ## GUI ##
 * Los iconos de los grupos y juegos ya no se buscan bajo demanda, esto se hace en un proceso paralelo nada más arrancar. Esto posiblemente sea retocado para que **bajo demanda** sean buscado por un proceso paralelo_.
@@ -45,12 +46,16 @@ Una de las ideas barajadas y probadas había sido poder agrupar juegos de distin
   * `NombreJuego.ext`
   * `NombreJuego\XXX.ext`
   * `NombreJuego.zip\XXX.ext`
-* Si un grupo sólo contiene un juego, el juego es mostrado directamente.
 * ¡Vídeos y Música! usando MPlayer como motor.
+* El panel de imagenes, textos, vídeo y música es en cierto modo configurable, pudiendo añadir los subpaneles que se deseen. 
+* Se muestran las estadísticas del Sistema y del Emulador.
+
 
 ## Gestor de juegos ##
-* Cada grupo muestra el icono del sistema al que pertenece. Como se pueden listar todos los sistema simultánemente se necesita para poder diferenciar los que tienen mismo nombre.
+* Cada grupo muestra el icono del sistema al que pertenece. Como se pueden listar todos los sistema simultánemente, se necesita para poder diferenciar los que tienen mismo nombre.
 * Posibilidad de crear grupos nuevos en el editor de juegos (de hecho, ahora editor de grupos y de juegos son cosas distintas; aunque el primero está includo en el segundo).
+* Si un grupo sólo contiene un juego, el juego es mostrado directamente en la lista.
+* Cuando la lista de juegos está activa, con ´CTRL´ + ´+´ y ´CTRL´ + ´-´ se puede cambiar el tamaño de la filas y la fuente de la lista
   
 
 # Emuteca 0.7.0.XX Beta #
