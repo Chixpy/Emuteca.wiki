@@ -9,6 +9,7 @@
 # Emuteca 0.8 #
 * [Inicio](v0_8-Home)
 * [Herramientas de compilación](v0_8-Building)
+* [Carpetas de autoconfiguración](v0_8-Auto-Config-Folders)
 * [Configuración de sistemas](v0_8-System-Configs)
 
 # Emuteca 0.7 (y anteriores) #

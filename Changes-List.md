@@ -5,10 +5,10 @@ En un futuro lejano. [Si la quieres compilar...](v0_8-Building)
 
 La versión que está en desarrollo actualmente vuelve estar comenzada desde cero (otra vez..). Tampoco se quiere añadir muchas más cosas de las que tiene la versión 0.7.
 
-En principio comenzó a ser desarrollada en CodeTyphon, pero posteriormente portada a Lazarus limpio con un par de módulos externos (que CodeTyphon incluía de serie).
+En principio comenzó a ser desarrollada en CodeTyphon, pero posteriormente portada a Lazarus limpio y necesita un par de módulos externos.
 
 * [VirualTreeView para Lazarus](https://github.com/blikblum/VirtualTreeView-Lazarus.git), la rama _lazarus_v5_. Que hay que instalar en el propio Lazarus. Posiblemente si durante el desarrollo se actualiza Lazarus se pase a usar la versión 6 ya que esta requiere actualmente la versión Trunk de FPC.
-* [TMPlayerControl](http://wiki.freepascal.org/TMPlayerControl). También ha de instalarse en el propio Lazarus... Y en un futuro posiblemente
+* [TMPlayerControl](http://wiki.freepascal.org/TMPlayerControl). También ha de instalarse en el propio Lazarus.
   
 Ambos módulos están incluidos como submódulos (de sólo lectura) en GIT, para conocer la versión exacta usada.
   
@@ -17,15 +17,16 @@ Se ha revisado sobre todo la estructura interna con los siguientes objetivos:
 * Mayor rapidez a la hora de cargar y listar los juegos.
 * Hacer las tareas largas que no interfieren en el funcionamiento del usuario en segundo plano.
 * Poder listar juegos de todos los sistemas simultáneamente.
-* Poder filtrar los juegos en base a etiquetas.
+* Poder filtrar los juegos en base a etiquetas o listas de juegos; estilo CatVer.ini de MAME.
 * Independizar el funcionamiento interno respecto a la interfaz.
   * Con posibilidad de desarrollar un entorno gráfico (p. ej. con SDL) aparte del "editor" (¿Para la versión 1.0, tal vez? ).
-* Mayor modularización para evitar repetición de código e independencia sobre el conjunto.  
+* Mayor modularización para reusar de forma rápida los distintos componentes.  
 
-Una de las ideas barajadas y probadas había sido poder agrupar juegos de distintos sistemas... pero no lo veo claro.
+Una de las ideas barajadas y probadas había sido poder agrupar juegos de distintos sistemas... Por ejemplo: Mario Bros. de Arcade y NES estuvieran en el mismo grupo... pero no lo veo claro y sería lioso.
 
 ## Interno ##
-* Se cargan todos grupos y juegos de todos los sistema activos. Por tanto ya no hay esperas al cambiar de sistema y se pueden listar todos los juegos de todos los sistemas simultáneamente. A cambio tarda más en arrancar (unos 15 segundos para 50000 juegos y 15000 grupos).
+
+* Al igual que la versión anterior, las listas de juegos se van cargando según se necesiten. Pero una vez cargadas se quedan en memoria y la siguiente vez que se vuelva a un sistema ya cargado no hará falta esperar. Por otra parte la velocidad de carga a aumentado bastante unos 100.000 juegos por minuto.
 * Básicamente todos los sistemas que usaban CRC32 para exportar/importar datos de los juegos pasan a usar SHA1 por defecto. Pero esto modificable de todas formas.
 * El SHA1 de los juegos en los sistema se calcula en un proceso paralelo una vez añadidos. Esto acelera el poder añadir juegos en masa y poder interactuar con ellos pero impedirá importar/exportar los datos de los juegos hasta que el proceso haya terminado (si usan SHA1 como identificador obviamente).
 * Cambiada, otra vez, la forma de guardar los datos de los juegos *y* las bases de datos para importar:
