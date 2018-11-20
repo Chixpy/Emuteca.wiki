@@ -3,6 +3,7 @@ Esta es la página principal de la ayuda para Emuteca v0.8 ([Ver otras versiones
 En principio esto está un poco precario, pero para comenzar a navegar puedes usar los siguientes enlaces:
 
 * [Instrucciones de compilación](v0_8-Building)
+* [Instalación](v0_8-Instalation)
 * [Primeros pasos](v0_8-First-Steps-1)
 * [Configuración de sistemas](v0_8-System-Configs)
 * [Carpetas de autoconfiguración](v0_8-Auto-Config-Folders)
