@@ -1,0 +1,1 @@
+El Gestor de Scripts es la ventana donde se puede programar mediante Pascal Script pequeños programas para realizar tareas de forma rápida y automática.

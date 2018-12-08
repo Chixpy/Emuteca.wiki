@@ -1,0 +1,1 @@
+El Gestor de Medios es la ventana donde se puede asignar los distintos archivos de medios (imágenes, textos, música y vídeos) a los juegos renombrando los correspondientes archivos.
