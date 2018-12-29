@@ -12,6 +12,7 @@ Otras páginas comunes a todas las versiones:
 
 * [Capturas de pantalla](Screenshots)
 * [Lista de cambios](Changes-List)
+* [Lista de lineas de comando para emuladores](Command_Lines)
 * [Historia de compilado](Building-History)
 * [Preguntas frecuentes](FAQ)
 * [Cosas por hacer](ToDo)

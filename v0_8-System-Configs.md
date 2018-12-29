@@ -17,6 +17,7 @@ En esta página se intentará explicar el funcionamiento genéral de Emuteca. Pa
 Esbozos e ideas no desarrolladas:
 * [DOSBox](v0_8-DOSBox-Config)
 * [Visual Pinball](v0_8-VisualPinball-Config)
+* [Acorn Archimedes](v0_8-Acorn_Archimedes)
 
 
 ## Emuladores ##

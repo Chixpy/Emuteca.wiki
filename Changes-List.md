@@ -5,31 +5,32 @@ En un futuro lejano. [Si la quieres compilar...](v0_8-Building)
 
 La versión que está en desarrollo actualmente vuelve estar comenzada desde cero (otra vez..). Tampoco se quiere añadir muchas más cosas de las que tiene la versión 0.7.
 
-En principio comenzó a ser desarrollada en CodeTyphon, pero posteriormente portada a Lazarus limpio y necesita un par de módulos externos.
+En principio comenzó a ser desarrollada en CodeTyphon, pero posteriormente portada a Lazarus limpio y se necesita intalar un par de librerías externos.
 
-* [VirualTreeView para Lazarus](https://github.com/blikblum/VirtualTreeView-Lazarus.git), la rama _lazarus_v5_. Que hay que instalar en el propio Lazarus. Posiblemente si durante el desarrollo se actualiza Lazarus se pase a usar la versión 6 ya que esta requiere actualmente la versión Trunk de FPC.
+* [VirualTreeView para Lazarus](https://github.com/blikblum/VirtualTreeView-Lazarus.git), la rama _lazarus_v5_. Que hay que instalar en el propio Lazarus. Posiblemente si durante el desarrollo se actualiza Lazarus se pase a usar la versión 6 ya que esta requiere actualmente la versión Trunk de FPC. (Aunque implicará rehacer todo el código de dichos componentes)
 * [TMPlayerControl](http://wiki.freepascal.org/TMPlayerControl). También ha de instalarse en el propio Lazarus.
   
 Ambos módulos están incluidos como submódulos (de sólo lectura) en GIT, para conocer la versión exacta usada.
   
 Se ha revisado sobre todo la estructura interna con los siguientes objetivos:
 
-* Mayor rapidez a la hora de cargar y listar los juegos.
-* Hacer las tareas largas que no interfieren en el funcionamiento del usuario en segundo plano.
+* Mayor rapidez a la hora de cargar y listar los juegos. ✔
+* Hacer las tareas largas que no interfieren en el funcionamiento del usuario en segundo plano. ✔
 * Poder listar juegos de todos los sistemas simultáneamente.
-* Poder filtrar los juegos en base a etiquetas o listas de juegos; estilo CatVer.ini de MAME.
-* Independizar el funcionamiento interno respecto a la interfaz.
+* Independizar el funcionamiento interno respecto a la interfaz. ✔
   * Con posibilidad de desarrollar un entorno gráfico (p. ej. con SDL) aparte del "editor" (¿Para la versión 1.0, tal vez? ).
-* Mayor modularización para reusar de forma rápida los distintos componentes.  
+* Mayor modularización para reusar de forma rápida los distintos componentes. ✔ 
+* Poder filtrar los juegos en base a etiquetas o listas de juegos; estilo CatVer.ini de MAME. ❌
+* Buscar una forma para poder simplificar los emuladores multisistema de tal forma que se pueda añadir los parámetros que identifican el núcleo a usar (MAME/Retroarch/Mednafen/¿Higan?) ❌
 
 Una de las ideas barajadas y probadas había sido poder agrupar juegos de distintos sistemas... Por ejemplo: Mario Bros. de Arcade y NES estuvieran en el mismo grupo... pero no lo veo claro y sería lioso.
 
 ## Interno ##
 
-* Al igual que la versión anterior, las listas de juegos se van cargando según se necesiten. Pero una vez cargadas se quedan en memoria y la siguiente vez que se vuelva a un sistema ya cargado no hará falta esperar. Por otra parte la velocidad de carga a aumentado bastante unos 100.000 juegos por minuto.
+* Al igual que la versión anterior, las listas de juegos se van cargando según se necesiten. Pero una vez cargadas se quedan en memoria y la siguiente vez que se vuelva a un sistema ya cargado no hará falta esperar. Por otra parte la velocidad de carga a aumentado bastante a unos 100.000 juegos por minuto.
 * Básicamente todos los sistemas que usaban CRC32 para exportar/importar datos de los juegos pasan a usar SHA1 por defecto. Pero esto modificable de todas formas.
 * El SHA1 de los juegos en los sistema se calcula en un proceso paralelo una vez añadidos. Esto acelera el poder añadir juegos en masa y poder interactuar con ellos pero impedirá importar/exportar los datos de los juegos hasta que el proceso haya terminado (si usan SHA1 como identificador obviamente).
-* Cambiada, otra vez, la forma de guardar los datos de los juegos *y* las bases de datos para importar:
+* Cambiada, otra vez, la forma de guardar los datos de los juegos y las bases de datos para importar:
   * Dos ficheros: uno para los juegos y otro para los grupos de cada sistema.
   * Por defecto en la carpeta `Systems` (antes se guardaban en `Data`).
   * Formato CVS (Comma Separated Values), aunque los grupos tienen la extensión .egl. Incluso de pueden abrir con cualquier hoja de cálculo, con su cabecera y todo (aunque no lo recomiendo...).
@@ -54,6 +55,7 @@ Una de las ideas barajadas y probadas había sido poder agrupar juegos de distin
 
 ## Gestor de juegos ##
 * Cada grupo muestra el icono del sistema al que pertenece. Como se pueden listar todos los sistema simultánemente, se necesita para poder diferenciar los que tienen mismo nombre.
+* Además cada sistema puede tener un icono propio para usar por defecto para su software.
 * Posibilidad de crear grupos nuevos en el editor de juegos (de hecho, ahora editor de grupos y de juegos son cosas distintas; aunque el primero está includo en el segundo).
 * Si un grupo sólo contiene un juego, el juego es mostrado directamente en la lista.
 * Cuando la lista de juegos está activa, con ´CTRL´ + ´+´ y ´CTRL´ + ´-´ se puede cambiar el tamaño de la filas y la fuente de la lista
