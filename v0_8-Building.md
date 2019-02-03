@@ -8,6 +8,7 @@ La versión de Lazarus fue inicialmentefue la 1.8.0RC5, aunque se ha ido actuali
 
 * A 17 de abril de 2018 se está usando la versión 1.8.2
 * 26 de julio de 2018 se ha actualizado a 1.8.4
+* 14 de enero de 2019 se ha actualizado a 2.0.0RC5
 
 ### VirtualTreeView ###
 
@@ -15,22 +16,13 @@ La versión de Lazarus fue inicialmentefue la 1.8.0RC5, aunque se ha ido actuali
 
 La versión exacta usada está añadida como submódulo de sólo lectura (Check-Out) en la carpeta `VirtualTreeView`.
 
-El paquete debe ser instalado en Lazarus. 
+Para instalarlo hay que hacer lo siguiente:
 
-Para poder instalar este paquete además se necesita tener el paquete [LCL Extensions de LuiPack](https://github.com/blikblum/luipack/tree/master/lclextensions). Y básicamente se tienen dos opciones:
-
-* Bajarse los archivos uno a uno manteniendo la estructura del directorio `lclextensions`, o
-* [Bajarse todo el repositorio](https://github.com/blikblum/luipack/archive/master.zip) y extraer solamente la carpeta `lclextensions`.
-
-Una vez se tienen los dos paquetes para poder intalar VirtualTreeView, hay que hacer lo siguiente:
-
-1. Copiar los archivos de los paquetes donde se quieran tener (puesto que se van a instalar de forma global para Lazarus)
-2. Preferiblemente en un proyecto nuevo.
-3. Abrir el paquete de LCL Extensions.
-4. `Añadir al proyecto` (en el menú `Usar`).
-5. Abrir el paquete de VirtualTreeView.
-6. `Instalar` (en el menú `Usar`).
-7. Recompilar Lazarus. 
+1. Copiar la carpeta del paquete donde se quieran tener (puesto que se van a instalar de forma global para Lazarus).
+2. Preferiblemente crear un proyecto nuevo.
+3. Abrir el paquete de VirtualTreeView.
+4. `Instalar` (en el menú `Usar`).
+5. Recompilar Lazarus. 
 
 Cuando termine tendrás la nueva paleta de componentes de VirtualTreeView.
 
@@ -49,7 +41,7 @@ Descargada directamente del SVN [Lazarus-CCR en SourceForge](https://sourceforge
 
 Para instalarlo:
 
-1. Copiar los archivos de los paquetes donde se quieran tener (puesto que se van a instalar de forma global para Lazarus).
+1. Copiar la carpeta del paquete donde se quiera tener (puesto que se van a instalar de forma global para Lazarus).
 2. Preferiblemente crear un proyecto nuevo.
 3. Abrir el paquete de `mplayercontrollaz.lpk`.
 6. `Instalar` (en el menú `Usar`).
@@ -76,7 +68,7 @@ Al igual que a partir de la v0.7 es utilizado para la documentación técnica de
 
 Se sigue usando, pero era usada como dependencia externa hasta el 17 de abril de 2018, cuando se ha cambiado a Lazarus 1.8.2 en el cual se ha actualizado a la versión de GIT.
 
-[Extraida del repositorio oficial](https://github.com/remobjects/pascalscript.git). 
+[Extraída del repositorio oficial](https://github.com/remobjects/pascalscript.git). 
 
 La versión exacta usada estaba añadida como submódulo de sólo lectura (Check-Out) en la carpeta `PascalScript`.
 
