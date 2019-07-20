@@ -1,18 +1,21 @@
 # Común #
+
 * [Inicio](Home)
-* [Capturas de pantalla](Screenshots)
+* [Capturas de pantalla](https://chixpy.github.io/Emuteca/pages/Screenshots)
 * [Lista de cambios](Changes-List)
 * [Historia de compilado](Building-History)
-* [Preguntas frecuentes](FAQ)
+* [Preguntas frecuentes](https://chixpy.github.io/Emuteca/pages/FAQ)
 * [Cosas por hacer](ToDo)
 
 # Emuteca 0.8 #
-* [Inicio](v0_8-Home)
+
+* [Ayuda usuario](https://chixpy.github.io/Emuteca/)
+* [Ayuda técnica](v0_8-Home)
 * [Herramientas de compilación](v0_8-Building)
 * [Carpetas de autoconfiguración](v0_8-Auto-Config-Folders)
-* [Configuración de sistemas](v0_8-System-Configs)
 
 # Emuteca 0.7 (y anteriores) #
+
 * [Inicio](v0_7-Home)
 * [Manual de usuario](v0_7-Manual)
   * [Instalación](v0_7-Instalation)

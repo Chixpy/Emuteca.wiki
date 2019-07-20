@@ -14,36 +14,39 @@ Ambos módulos están incluidos como submódulos (de sólo lectura) en GIT, para
   
 Se ha revisado sobre todo la estructura interna con los siguientes objetivos:
 
-* Mayor rapidez a la hora de cargar y listar los juegos. ✔
-* Hacer las tareas largas que no interfieren en el funcionamiento del usuario en segundo plano. ✔
-* Poder listar juegos de todos los sistemas simultáneamente.
-* Independizar el funcionamiento interno respecto a la interfaz. ✔
+* [X] Mayor rapidez a la hora de cargar y listar los juegos.
+* [X] Hacer las tareas largas que no interfieren en el funcionamiento del usuario en segundo plano.
+* [X] Poder listar juegos de todos los sistemas simultáneamente.
+* [X] Independizar el funcionamiento interno respecto a la interfaz.
   * Con posibilidad de desarrollar un entorno gráfico (p. ej. con SDL) aparte del "editor" (¿Para la versión 1.0, tal vez? ).
-* Mayor modularización para reusar de forma rápida los distintos componentes. ✔ 
-* Poder filtrar los juegos en base a etiquetas o listas de juegos; estilo CatVer.ini de MAME. ❌
-* Buscar una forma para poder simplificar los emuladores multisistema de tal forma que se pueda añadir los parámetros que identifican el núcleo a usar (MAME/Retroarch/Mednafen/¿Higan?) ❌
+* [X] Mayor modularización para reusar de forma rápida los distintos componentes. 
+* [] Poder filtrar los juegos en base a etiquetas o listas de juegos; estilo CatVer.ini de MAME.
+* [X] Buscar una forma para poder simplificar los emuladores multisistema de tal forma que se pueda añadir los parámetros que identifican el núcleo a usar (MAME/Retroarch/Mednafen/¿Higan?)
 
 Una de las ideas barajadas y probadas había sido poder agrupar juegos de distintos sistemas... Por ejemplo: Mario Bros. de Arcade y NES estuvieran en el mismo grupo... pero no lo veo claro y sería lioso.
 
 ## Interno ##
 
-* Al igual que la versión anterior, las listas de juegos se van cargando según se necesiten. Pero una vez cargadas se quedan en memoria y la siguiente vez que se vuelva a un sistema ya cargado no hará falta esperar. Por otra parte la velocidad de carga a aumentado bastante a unos 100.000 juegos por minuto.
-* Básicamente todos los sistemas que usaban CRC32 para exportar/importar datos de los juegos pasan a usar SHA1 por defecto. Pero esto modificable de todas formas.
+* Al igual que la versión anterior, las listas de juegos se van cargando según se necesiten. Pero una vez cargadas se quedan en memoria y la siguiente vez que se vuelva a un sistema ya cargado no hará falta esperar. Por otra parte la velocidad de carga a aumentado bastante a unos 100.000 juegos por minuto. Cuando he actualizado mi ordenador a un i7 me carga 300.000 por minuto
+* Básicamente todos los sistemas que usaban CRC32 y no sean CD/DVD para exportar/importar datos de los juegos pasan a usar SHA1 por defecto.
 * El SHA1 de los juegos en los sistema se calcula en un proceso paralelo una vez añadidos. Esto acelera el poder añadir juegos en masa y poder interactuar con ellos pero impedirá importar/exportar los datos de los juegos hasta que el proceso haya terminado (si usan SHA1 como identificador obviamente).
 * Cambiada, otra vez, la forma de guardar los datos de los juegos y las bases de datos para importar:
   * Dos ficheros: uno para los juegos y otro para los grupos de cada sistema.
   * Por defecto en la carpeta `Systems` (antes se guardaban en `Data`).
   * Formato CVS (Comma Separated Values), aunque los grupos tienen la extensión .egl. Incluso de pueden abrir con cualquier hoja de cálculo, con su cabecera y todo (aunque no lo recomiendo...).
   * A cambio es mucho más rápida su lectura y escritura (unos 15 segundos para 50000 juegos y 15000 grupos, creo que me repito...).
-  * Ya no se usan .INI, para las bases de datos para exportar/importar. Sino CSV.
+  * Ya no se usan .INI, para las bases de datos para exportar/importar. Sino CSV también.
   * Ahora también se pueden hacer importaciones parciales, dicho de otro modo cambiar solo los valores de un campo dejando los otros como están (´@´ para señalar que no se debe modificar ese campo).
-  * Al exportar se mantiene el contenido del archivo anterior.
-* Tras muchas pruebas y cambios de perspectiva, al final la estructura interna de organización no ha variado mucho, aunque más cohesionada (por ejemplo, desde un juego se puede acceder al grupo y sistema al que pertenece).
-* Los juegos pueden tener variables extra para poder pasarlas a los parámetros del emulador. Por ejemplo, el número de mapa en Doom para poder ejecutarlo directamente.
+  * Al exportar se mantiene el contenido del archivo anterior que no se haya modificado.
+* Tras muchas pruebas y cambios de perspectiva, al final la estructura interna de organización no ha variado mucho, aunque está más cohesionada (por ejemplo, desde un juego se puede acceder al grupo y sistema al que pertenece).
+* Mejorado el soporte de los emuladores multisistema, añadiendo parámetros avanzados para:
+  * Poner un parámetro que puede configurar el sistema que lo ejecute.
+  * Poner paramétros que dependen de la extensión de la ROM (y diferenciar cassettes, cartuchos o discos)
+  * Poner parámetros que se pueden configurar en cada juego (nº de mapa en Doom, o la orden necesaria dentro del emulador para poder autoarrancar el juego si lo soporta el emulador desde la línea de commandos).
 * Soporte, a ver si de manera definitiva, de nombres de archivo con caracteres que no son ANSI al descomprimir y ejecutar.
 
 ## GUI ##
-* Los iconos de los grupos y juegos ya no se buscan bajo demanda, esto se hace en un proceso paralelo nada más arrancar. Esto posiblemente sea retocado para que **bajo demanda** sean buscado por un proceso paralelo_.
+* Los iconos de los grupos y juegos ya no se buscan bajo demanda, esto se hace en un proceso paralelo nada más arrancar. Esto posiblemente sea retocado para que **bajo demanda** sean buscado por un proceso paralelo.
 * Se ha quitado el buscar ficheros multimedia que esten de la forma `XXX.zip\NombreJuego.ext`. Es muy lento y entra en conflicto con la forma `NombreJuego.zip\XXX.ext` (Aunque realmente dicha búsqueda solo entraba en funcionamiento si no se encontraban archivos de las otras disponibles). Dicho de otro modo, se busca de las siguiente formas:
   * `NombreJuego.ext`
   * `NombreJuego\XXX.ext`
@@ -52,11 +55,10 @@ Una de las ideas barajadas y probadas había sido poder agrupar juegos de distin
 * El panel de imagenes, textos, vídeo y música es en cierto modo configurable, pudiendo añadir los subpaneles que se deseen. 
 * Se muestran las estadísticas del Sistema y del Emulador.
 
-
-## Gestor de juegos ##
+## Listado de juegos ##
 * Cada grupo muestra el icono del sistema al que pertenece. Como se pueden listar todos los sistema simultánemente, se necesita para poder diferenciar los que tienen mismo nombre.
 * Además cada sistema puede tener un icono propio para usar por defecto para su software.
-* Posibilidad de crear grupos nuevos en el editor de juegos (de hecho, ahora editor de grupos y de juegos son cosas distintas; aunque el primero está includo en el segundo).
+* Posibilidad de crear grupos nuevos en el editor de juegos (de hecho, ahora editor de grupos y de juegos son cosas distintas; aunque el primero está incluido en el segundo).
 * Si un grupo sólo contiene un juego, el juego es mostrado directamente en la lista.
 * Cuando la lista de juegos está activa, con ´CTRL´ + ´+´ y ´CTRL´ + ´-´ se puede cambiar el tamaño de la filas y la fuente de la lista
   

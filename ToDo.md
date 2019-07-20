@@ -24,6 +24,8 @@ Para la siguiente versión lo que tengo pensado es:
 
 Lo siguiente son mejoras que me gustaría hacer pero que no son críticas para ser hechas para una versión de Emuteca específica.
 
+De hecho la mayoría están pensadas desde la perspectiva de lo que tenía la versión 0.7
+
 ### Sencillo ###
 Tonterías que en teoría son poco tiempo que no he hecho por vagueza...
 
