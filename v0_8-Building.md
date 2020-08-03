@@ -9,49 +9,11 @@ La versión de Lazarus fue inicialmentefue la 1.8.0RC5, aunque se ha ido actuali
 * A 17 de abril de 2018 se está usando la versión 1.8.2
 * 26 de julio de 2018 se ha actualizado a 1.8.4
 * 14 de enero de 2019 se ha actualizado a 2.0.0RC5
+* 30 de julio de 2020 sa ha actualizado a 2.0.10 + FPC 3.2.0
 
-### VirtualTreeView ###
-
-[Versión 5 portada a Lazarus](https://github.com/blikblum/VirtualTreeView-Lazarus.git), la rama lazarus_v5. 
-
-La versión exacta usada está añadida como submódulo de sólo lectura (Check-Out) en la carpeta `VirtualTreeView`.
-
-Para instalarlo hay que hacer lo siguiente:
-
-1. Copiar la carpeta del paquete donde se quieran tener (puesto que se van a instalar de forma global para Lazarus).
-2. Preferiblemente crear un proyecto nuevo.
-3. Abrir el paquete de VirtualTreeView.
-4. `Instalar` (en el menú `Usar`).
-5. Recompilar Lazarus. 
-
-Cuando termine tendrás la nueva paleta de componentes de VirtualTreeView.
-
-NOTA: Posblemente cuando se actualice Lazarus para que use FPC 3.1, este componente se actualizará a la version 6.
-
-### TMPlayerControl ###
-
-**A partir del 8 de junio de 2018**
-
-[Página principal de TMPlayerControl](http://wiki.freepascal.org/TMPlayerControl)
-
-> (C) Mattias Gaertner (package maintainer), Michael Koecher, Mike Thompson
-> [Modified](http://svn.freepascal.org/svn/lazarus/trunk/COPYING.modifiedLGPL.txt) [LGPL](http://svn.freepascal.org/svn/lazarus/trunk/COPYING.LGPL.txt) (La misma que  FPC RTL y Lazarus LCL).
-
-Descargada directamente del SVN [Lazarus-CCR en SourceForge](https://sourceforge.net/projects/lazarus-ccr/). Y debe ser insatlado en Lázarus.
-
-Para instalarlo:
-
-1. Copiar la carpeta del paquete donde se quiera tener (puesto que se van a instalar de forma global para Lazarus).
-2. Preferiblemente crear un proyecto nuevo.
-3. Abrir el paquete de `mplayercontrollaz.lpk`.
-6. `Instalar` (en el menú `Usar`).
-7. Recompilar Lazarus. 
-
-Cuando termine tendrás TMPlayerControl en la pestaña Multimedia.
-
-Por otra parte, aunque no tenga que ver con el proceso de compilado, indicar que es usado el Mplayer oficial y tiene sus propias licencias (GPL pricipalmente).
-
-NOTA: Tal vez en un futuro cree un componente propio que realice la misma tarea pero de forma personalizada.
+A partir de Lazarus 2.0.10 se tiene el Administrador de Paquetes en Línea donde se pueden obtener directamente los paquetes usados para compilar Emuteca:
+ * VirtualTreeView V5
+ * MPlayer
 
 ### PasDoc ###
 
@@ -64,19 +26,9 @@ Al igual que a partir de la v0.7 es utilizado para la documentación técnica de
 
 ## Cosas que dejaros de ser necesarias ##
 
-### Pascal Script ###
+Tanto MPlayer y VirtualTreeView pasaron de instalarse de forma separada a partir del 30 de julio de 2020, pudiéndose obtener ambos a través del Administrador de Paquetes en Línea. 
 
-Se sigue usando, pero era usada como dependencia externa hasta el 17 de abril de 2018, cuando se ha cambiado a Lazarus 1.8.2 en el cual se ha actualizado a la versión de GIT.
-
-[Extraída del repositorio oficial](https://github.com/remobjects/pascalscript.git). 
-
-La versión exacta usada estaba añadida como submódulo de sólo lectura (Check-Out) en la carpeta `PascalScript`.
-
-Lazarus incluía una versión antigua de Pascal Script, porque la necesita para ciertos componentes que trae por defecto.
-
-Esto complicaba la instalación dentro de Lazarus, así que este paquete es usado directamente desde el proyecto de Emuteca y desde el mismo directorio donde se encuentra el submódulo de GIT.
-
-Esto tenía un problema; y es que al intentar mostrar un formulario por primera vez, Lazarus muestra un aviso indicando una duplicidad de componentes y que si se quiere instalar. Ante esto tan solo hay indicarle que **no queremos instalarlo** y que continue cargando el formulario. Esto sucedía cada vez que abrimos un formulario.
+Pascal Script dejó de usarse como dependencia externa el 17 de abril de 2018, cuando la versión incorporada con Lazarus 1.8.2 se actualizó a la versión de GIT. 
 
 ## Un poco de historia ##
 Si quieres conocer un poco la historia de todos estos cambios y la motivación visita: [Historia de compilado](Building-History)
