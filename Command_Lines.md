@@ -15,7 +15,7 @@ Esta lista no incluye emuladores que simplemente aceptan el siguiente formato pa
 EjecutableEMU.exe "%ROM%"
 '''
 
-Puesto que simple y llanamente funcionan sin más. Incluso si se arrastra la ROM encima del ejecutable o se tiene asociada la extensión con el programa al hacer doble click sobre la ROm la abrirá automáticamente.
+Puesto que simple y llanamente funcionan sin más. Incluso si se arrastra la ROM encima del ejecutable o se tiene asociada la extensión con el programa al hacer doble click sobre la ROM la abrirá automáticamente.
 
 ## Sin línea de comandos ##
 
@@ -64,7 +64,7 @@ Por tanto vemos que diferencia si el juego está en disco, cinta o cartucho. Y t
 El nombre de fichero de la ROM va separado por un espacio.
 
 ## Por investigar ##
-
+<pre>
 Laserdisc Daphne vldp -fullscreen -x 640 -y 480 -nohwaccel
 Magnavox Odyssey 2 O2EMLauncher.exe "[ROMPATH]\[ROMFILE]"
 MAME MameUI32.exe -nowindow -joy -skip_gameinfo
@@ -90,22 +90,27 @@ Sega SG1000 Fusion.exe -fullscreen "[ROMPATH]\[ROMFILE]"
 Sony PSX psxfin.exe -f "[ROMPATH]\[ROMFILE]"
 Spectrum fuse.exe -full-screen "[ROMPATH]\[ROMFILE]" (***WIP)
 Vectrex ParaJVE_console.exe -GAME="[ROMPATH]\[ROMFILE]" -fullscreen=TRUE -menu=OFF
+</pre>
 
 I am having issues/requests with the following above emulators though:
 
+<pre>
 Laserdisc Need Panel images per game
 Commodore 64 Swap Ports (Alt+J) - Cannot Set Button?
 Commodore Amiga Need to set up 2 Player games keys
 Philips CDi Need to set Fullsvcreen (Stretch) by default
 Sinclair ZX Spectrum Cannot set Keys - WIP***
+</pre>
 
 And these are the emulators I gave up trying to get working to my spec;
 
+<pre>
 Amstrad CPC Exit doesn't close down Application (even though set in GameEx)
 Apple 2 Not Fullscreen (F5) Tried -f -d <rom>
 Acorn BBC Micro Doesn't Autorun / Cannot set Keys
 Sony PSP MSVCP120.dll issue (Visual Studio bug)
 Sony PS2 MSVCP120.dll issue (Visual Studio bug)
+</pre>
 
 Amstrad CPC although exits, doesn't close down the actual application (still runs in background) WinApe issue maybe?
 
@@ -113,6 +118,7 @@ PSP/PS2 requires Visual Studio install which breaks my MAME gaming :( (see other
 
 Any suggestions/help/comments would be great!!!
 
+<pre>
 System	Category	Emulator	Command-line
 Adobe Flash Games	Misc	SWF Opener	SWFOpener.exe "[ROMPATH]\[ROMFILE]" -full
 Atari 2600	Console	MESS	mess.exe a2600 -cart "[ROMPATH]\[ROMFILE]"
@@ -172,3 +178,4 @@ Sony PocketStation	Handheld	PKEmu1
 Console	Kega Fusion	Fusion.exe -fullscreen "[ROMPATH]\[ROMFILE]"
 VTech CreatiVision	Console	MESS	mess.exe crvision -cart "[ROMPATH]\[ROMFILE]"
 Watara Supervision	Handheld	MESS
+</pre>

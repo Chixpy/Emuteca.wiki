@@ -1,10 +1,7 @@
 # Común #
 
 * [Inicio](Home)
-* [Capturas de pantalla](https://chixpy.github.io/Emuteca/pages/Screenshots)
-* [Lista de cambios](Changes-List)
 * [Historia de compilado](Building-History)
-* [Preguntas frecuentes](https://chixpy.github.io/Emuteca/pages/FAQ)
 * [Cosas por hacer](ToDo)
 
 # Emuteca 0.8 #

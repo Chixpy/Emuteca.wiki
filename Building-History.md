@@ -23,3 +23,5 @@ Durante unos años dejé el proyecto un poco de lado, aunque estuviera incomplet
 Al comienzo de dicha estructuración estuve probando otra serie de puntos de vista en la forma de gestionar la estructura, separar datos de sus vistas y demás. Aunque en el fondo al final no es que haya cambiado demasiado...
 
 Todo esto, usando CodeTyphon para compilar. Hasta que llegó una versión en la que en su manía de querer ocultar sus raices de Lazarus decidieron cambiar las extensiones de los archivos usadas por Lazarus y otras cosas. Que fue cuando decidí volver a usar Lázarus oficial otra vez para la versión 0.8 junto a un par de componentes externos: PascalScript y VirtualTreeView.
+
+A partir de Lazarus 2.0.10, se comenzaron a usar las versiones de dichos componentes incluidas en el Administrador de Paquetes en Línea.
