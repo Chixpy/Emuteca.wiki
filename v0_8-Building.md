@@ -27,7 +27,7 @@ Al igual que a partir de la v0.7 es utilizado para la documentación técnica de
 
 ## Cosas que dejaros de ser necesarias ##
 
-Tanto **MPlayer** y **VirtualTreeView** pasaron de instalarse de forma separada a partir del 30 de julio de 2020, pudiéndose obtener ambos a través del Administrador de Paquetes en Línea. 
+Tanto **MPlayer** y **VirtualTreeView** dejaron de instalarse de forma separada a partir del 30 de julio de 2020, pudiéndose obtener ambos a través del Administrador de Paquetes en Línea. 
 
 **Pascal Script** dejó de usarse como dependencia externa el 17 de abril de 2018, cuando la versión incorporada con Lazarus 1.8.2 se actualizó a la versión de GIT. 
 
