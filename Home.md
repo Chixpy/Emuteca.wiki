@@ -1,12 +1,8 @@
-Esto debería ser una _especie_ de ayuda sobre el programa, la verdad que no
-muy completa ya que documentar cosas es más aburrido que programar XD.
+Esto debería ser una _especie_ de ayuda sobre el programa, la verdad que no muy completa ya que documentar cosas es más aburrido que programar XD.
 
 # Introducción #
 
-Emuteca es un _front-end_ o interfaz para gestionar juegos. Principalmente
-pensado para emuladores, aunque nada impide usarlo para juegos del PC o incluso
-configurarlo para buscar archivos `.txt` y como _emulador_ poner el Bloc de
-Notas.
+Emuteca es un _front-end_ o interfaz para gestionar juegos. Principalmente pensado para emuladores, aunque nada impide usarlo para juegos del PC, mapas de FPS, o incluso configurarlo para buscar archivos `.txt` y como _emulador_ poner el Bloc de Notas.
 
 Mientras se desarrolla la versión 0.8, la ayuda se encuentra dividida en dos partes.
 

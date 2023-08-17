@@ -13,7 +13,7 @@ La instalación de Emuteca consiste simplemente en descomprimir el fichero .7z e
 
 No hay versión con instalador, así que tienes la libertad de hacer un acceso directo al programa dónde más te guste.
 
-Si no sabes como descomprimir un archivo .7z o hacer un acceso directo ~~cómprate una máquina de escribir~~ prueba a usar [7-zip](http://www.7-zip.org), [PeaZip](http://peazip.sourceforge.net) o WinRar para descomprimirlo.
+Si no sabes como descomprimir un archivo .7z ~~cómprate una máquina de escribir~~ prueba a usar [7-zip](http://www.7-zip.org), [PeaZip](http://peazip.sourceforge.net) o WinRar para descomprimirlo.
 
 Si no sabes hacer un acceso directo, ahora sí, cómprate una máquina de escribir y déjame en paz.
 
@@ -21,7 +21,7 @@ Si no sabes hacer un acceso directo, ahora sí, cómprate una máquina de escrib
 
 Para desinstalar el programa simplemente borra la carpeta dónde _instalaste_ Emuteca... Aseguraté de que no guardaste ahí algo importate que quisieras mantener como por ejemplo los datos exportados de los sistemas.
 
-El programa por sí mismo no _debería_ haber creado ningún archivo fuera de su directorio durante su uso (excepto de forma temporal o se le indiqueexplicitamente para otras cosas), tampoco modifica el registro de Windows.
+El programa por sí mismo no _debería_ haber creado ningún archivo fuera de su directorio durante su uso (excepto de forma temporal o se le indique explicitamente para otras cosas). Tampoco modifica el registro de Windows.
 
 ## Actualización ##
 
