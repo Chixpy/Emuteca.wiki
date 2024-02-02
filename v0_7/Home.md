@@ -11,14 +11,14 @@ Notas. XD XD XD XD.
 
 Aunque nada mejor que una captura de pantalla para verlo de forma rápida.
 
-![Emuteca 0.6.X.X](img/0_6/FormPrincipal2.png)
+![Emuteca 0.7.X.X](img/0_7/GameManager.png)
 
 # Version 0.7 #
 Ésta es la ayuda que había escrita para la versión 0.7 (y anteriores); aunque no estaba muy completa:
 
-  * [Manual de usuario](v0_7-Manual)
+  * [Manual de usuario](v0_7/Manual.md)
   * [Galería de imágenes](Screenshots)
   * [Lista de cambios del programa](Changes-List)
-  * [Herramientas necesarias para la compilación](v0_7-Building)
+  * [Herramientas necesarias para la compilación](v0_7/Building.md)
   * [Preguntas frecuentes](FAQ)
   * [Cosas por hacer](ToDo)

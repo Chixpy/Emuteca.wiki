@@ -1,1 +1,0 @@
-Movido a su página: https://chixpy.github.io/Emuteca/pages/Dialogs/Auto-Config-Folders.html

@@ -1,0 +1,180 @@
+{
+  "main": {
+    "id": "9e64b4845fceb3e4",
+    "type": "split",
+    "children": [
+      {
+        "id": "c014b1828d07372f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cf1610fed0b7f5e5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "v0_8/Managers.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a07c2b4f703e0956",
+    "type": "split",
+    "children": [
+      {
+        "id": "a5dbddadeceea41c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1cdd8fd349e42793",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "f143da62e0c28b4f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "ae00666210d3a31b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 297.5
+  },
+  "right": {
+    "id": "83dc1b1f3e271867",
+    "type": "split",
+    "children": [
+      {
+        "id": "3335d78a9e50e4f8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "78a19a8b1d7103ac",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "v0_8/Managers.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "b8e17e1650123e35",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "v0_8/Managers.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "61643485587eec5a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "3895900aa5964794",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "v0_8/Managers.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo canvas": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false
+    }
+  },
+  "active": "cf1610fed0b7f5e5",
+  "lastOpenFiles": [
+    "v0_8/Emulator_Manager.md",
+    "v0_8/First-Steps-1.md",
+    "v0_8/Building.md",
+    "v0_8/Duke-Nukem-3D-Config.md",
+    "v0_8/DOSBox-Config.md",
+    "v0_8/Doom-Config.md",
+    "v0_8/Disk-Config.md",
+    "v0_8/CD-Config.md",
+    "v0_8/Cart-Config.md",
+    "v0_8/Home.md",
+    "v0_8/Auto-Config-Folders.md",
+    "_Sidebar.md",
+    "img/0_7/GameManager.png",
+    "v0_8/Arcade-Config.md",
+    "v0_8/Acorn_Archimedes.md",
+    "v0_7/Home.md",
+    "Home.md",
+    "ToDo.md",
+    "v0_8/Media_Manager.md",
+    "v0_8/VisualPinball-Config.md",
+    "v0_8/System_Manager.md",
+    "v0_8/Script_Manager.md",
+    "v0_8/Quake-Config.md",
+    "v0_8/PSI_FPCStrUtils.md",
+    "v0_8/PSI_CHXBasic.md",
+    "v0_8/Progress_Windows.md",
+    "v0_8/Manual.md",
+    "v0_8",
+    "v0_7"
+  ]
+}

@@ -1,1 +1,0 @@
-Pasado a [su página en la web](https://chixpy.github.io/Emuteca/pages/Systems/Disk-Config.html).

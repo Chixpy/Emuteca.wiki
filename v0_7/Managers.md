@@ -1,7 +1,7 @@
 Trabajando en la ayuda... :P
 
 # Gestor de juegos #
-> _Puedes ver información más detallada [en su página correspondiente](v0_7-Game-Manager)_
+> _Puedes ver información más detallada [en su página correspondiente](Game-Manager.md)_
 
 Se trata de la página principal de Emuteca. Con el se puede ver la lista de
 videojuegos, sus ficheros asignados y sus propiedades. También se puede editar

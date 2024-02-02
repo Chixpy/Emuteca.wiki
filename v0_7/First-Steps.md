@@ -5,7 +5,7 @@ Ahora con vídeo y todo (Emuteca 0.6 y con _Epic Fail_ al final)
 
 [![Emuteca 0.6 example](http://img.youtube.com/vi/KlsoZ65PCU4/0.jpg)](http://www.youtube.com/watch?v=KlsoZ65PCU4)
 
-Si ya tienes [instalado](v0_7-Instalation) Emuteca, ejecútalo y... obtienes una
+Si ya tienes [instalado](v0_7/Instalation.md) Emuteca, ejecútalo y... obtienes una
 ventana fea y vacía con los colores blanco y gris (o los colores que tengas
 del tema de Windows). Probablemente te haya salido un mensaje indicando
 cuál sería el primer paso a realizar y que habrás ignorado completamente.
@@ -32,7 +32,7 @@ Una vez configurados y marcados uno o varios sistemas, pulsa el botón "Aceptar"
 y volverás a la pantalla prinicipal.
 
 Si quieres saber para que sirven las demás cosas de este gestor puedes mirar
-la parte que le corresponde en [el manual](v0_7-Manual).
+la parte que le corresponde en [el manual](v0_7/Manual.md).
 
 # Actualizando la lista de archivos #
 
@@ -70,7 +70,7 @@ cuales son deberás consultar la ayuda del propio emulador)
 Una vez configurado y marcado uno o más emuladores, pulsa el botón "Aceptar"
 para volver a la ventana principal. Para obtener más información sobre el
 resto de campos del Gestor de Emuladores puedes mirar la parte que le
-corresponde en [el manual](v0_7-Manual)
+corresponde en [el manual](v0_7/Manual.md)
 
 Aún falta un pequeño detalle: Indicar al sistema que use el emulador que le
 corresponde es el emulador recién configurado. Para ello vuelve al Gestor de
@@ -93,4 +93,4 @@ concreto.
 Y dicho esto... ¡A jugar!
 
 Si quieres más información sobre las ventanas, sus elementos y opciones o como
-realizar ciertas cosas consulta [el manual](v0_7-Manual).
+realizar ciertas cosas consulta [el manual](v0_7/Manual.md).

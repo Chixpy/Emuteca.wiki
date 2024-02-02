@@ -1,7 +1,7 @@
 Clase cGame en los scripts
 
 Simplificando:
-```
+```fpc
   cGame = class
   private
   ...
@@ -48,19 +48,19 @@ Simplificando:
   end;
 ```
 
-# Propiedades #
+## Propiedades
+
 Antes de nada: Las propiedades se refieren **a la versión** en cuestión.
 
-## Datos básicos ##
-### Key ###
-**property Key: String;**
+### Datos básicos
+
+#### Key
+
+`property Key: String;`
 
 Clave del juego. Aunque puede ser muy confuso su uso.
 
-Normalmente contiene el CRC32 del archivo, mientras que en otros casos
-puede contener el nombre del fichero del juego o incluso un valor arbitrario.
-Cuando se exportan/importan los datos este valor será el usado para identificar
-el juego. **Siempre en minúsculas**.
+Normalmente contiene el CRC32 del archivo, mientras que en otros casos puede contener el nombre del fichero del juego o incluso un valor arbitrario. Cuando se exportan/importan los datos este valor será el usado para identificar el juego. **Siempre en minúsculas**.
 
 En la mayoría de sistemas, cada juego se trata de un fichero independiente y
 "consistente" (siempre que estén siempre un mismo formato, claro);
@@ -91,7 +91,7 @@ Pongamos unos casos de ejemplo que ya deberías conocer de memoria:
     * Otra alternativa sería usar los iso, bin y mdf directamente...
     * Otra alternativa pero que no es convicente: TOSEC Iso.
 
-### Name ###
+#### Name ###
 **property Name: String;**
 
 Nombre del juego. No hay más complicación... ¿o sí? ¿Trasliterados,
@@ -107,7 +107,7 @@ existe la propiedad _SortKey_
 Otra cosa diferente es que mientras se construyen las bases de datos valga
 con trasliterados o traducidos... pero no debería ir aquí.
 
-### SortKey ###
+#### SortKey ###
 **property SortKey: String;**
 
 Clave que usará para realizar la ordenación alfabética del título. Basicamente
@@ -117,7 +117,7 @@ es el título del juego:
   * Adaptado a ASCII de 7-bits. Por ejemplo sustituyendo "Ñ" por "NZZ". "Á" por A, etc.
   * Todas las letran minúsculas.
 
-### GameGroup ###
+#### GameGroup ###
 **property GameGroup: String;**
 
 Identificador del grupo al que pertenece este juego. Contiene el identificador
@@ -128,35 +128,35 @@ la hora de escanear la lista de juegos de un sistema la primera vez).
 Manejar con cuidado, y a no ser que se quiera cambiar de grupo al juego
 obteniendo la /Key/ del grupo de destino, mejor no tocarlo.
 
-### Folder ###
+#### Folder ###
 **property Folder: String;**
 
 Carpeta (o zip/7z/rar/etc.) dónde se encuentra el archivo del juego
 
-### FileName ###
+#### FileName ###
 **property FileName: String;**
 
 Nombre del archivo del juego
 
-## Datos de la publicación ##
-### Version ###
+### Datos de la publicación ##
+#### Version ###
 **property Version: String;**
 
 Número de versión del programa (u otro tipo de cadena), que no esté recogido en
 las otras propiedes de la clase.
 
-### Year ###
+#### Year ###
 **property Year: String;**
 
 Año de publicación **de esta versión**. También puede ser la fecha concreta y en formato `YYYY/MM/DD`.
 
-### Publisher ###
+#### Publisher ###
 **property Publisher: String;**
 
 Empresa que **ha publicado esta versión**. (Hasta el gorro de la confusión de
 quién publica, quién desarrolla y quién tiene los derechos de un juego)
 
-### Zones ###
+#### Zones ###
 **property Zones: TStringList read;**
 
 Es una lista de strings con las zonas en las que se ha publicado esta versión.
@@ -170,23 +170,23 @@ Si son zonas más amplias:
   * AS = Asia
   * etc,
 
-### Languages ###
+#### Languages ###
 **property Languages: TStringList read;**
 
 Lista de lenguajes del texto del juego en ISO 639-1 (2 letras). Al igual que
 las zonas, para una posible traducción
 
-### License ###
+#### License ###
 **property License: String;**
 
 Licencia del juego: Freeware, GPL, etc.
 
-### ReleaseType ###
+#### ReleaseType ###
 **property ReleaseType: String;**
 
 Si es alpha, beta, prototipo, demo, etc.
 
-## Tags ##
+### Tags ##
 **property Tags: TStringList read;**
 
 Para dar una idea de las cosas que pueden entrar aquí: http://www.uvlist.com.
@@ -197,25 +197,25 @@ Creatures/Spiders; Time/Middle Ages; Mood/Humor; y cosas así
 Pero aquí solo se incluyen aquello que no estén incluidos en el grupo al que
 pertenece.
 
-## Datos de _Cowering_ ##
+### Datos de _Cowering_ ##
 
-### Verified ###
+#### Verified ###
 **property Verified: Boolean;**
 
 ¿Está verificado que la imagen es correcta? Normalmente identficada con **[!]**
 
-### Alternate ###
+#### Alternate ###
 **property Alternate: String;**
 
 El `[a1]`, `[a2]` que usan los distintos sistemas de renombrado
 (/cowering/)
-### BadDump ###
+#### BadDump ###
 **property BadDump: String;**
 
 ¿Se trata de una versión que está mal copiada?. El que sea una cadena de
 caracteres es para indicar que es lo que está mal y si es cítico el asunto.
 
-### Fixed ###
+#### Fixed ###
 **property Fixed: String;**
 
 ¿Está hackeada con el propósito de hacer que funcione?
@@ -224,15 +224,15 @@ No es para saltarse protecciones anticopia lógicas.
 
 ¿Es una traducción no oficial?
 
-### Trainer ###
+#### Trainer ###
 **property Trainer: String;**
 
 ¿Está hackeada con el propósito de usar trucos?
 
-### Translation ###
+#### Translation ###
 **property Translation: String;**
 
-### Pirate ###
+#### Pirate ###
 **property Pirate: String;**
 
 ¿Es una versión pirata? Es decir sin licencia oficial.
@@ -245,39 +245,39 @@ No es para saltarse protecciones anticopia lógicas.
 
 
 
-### Hack ###
+#### Hack ###
 **property Hack: String;**
 
 ¿Se trata de una versión modificada? Normalmente para aquellos que tienen una
 intro.
 
-## Datos estadísticos ##
+### Datos estadísticos ##
 Estas propiedades son heredadas de cGameStats
-### LastTime ###
+#### LastTime ###
 **property LastTime: TDateTime;**
 
 Última vez que se ejecutó
 
-### TimesPlayed ###
+#### TimesPlayed ###
 **property TimesPlayed: Integer;**
 
 Número de veces que se ha ejecutado
 
-### PlayingTime ###
+#### PlayingTime ###
 **property PlayingTime: TDateTime;**
 
 Tiempo jugado.
 
-### DataString ###
+#### DataString ###
 **property DataString: String;**
 
 Propiedad para leer o grabar los datos de un juego en una string. Usada
 internamente para guardar los datos en los ficheros. Aunque puede ser de
 utilidad para copiar los datos de un juego en otro.
 
-## Métodos ##
+### Métodos ##
 
-### Constructor ###
+#### Constructor ###
 **constructor Create(const aFolder: String; const aFileName: String; const aKey: String);**
 
 Crea un objeto cGame.
@@ -286,7 +286,7 @@ Crea un objeto cGame.
   * aFilename: Nombre del fichero
   * aKey: Clave del juego
 
-### Destructor ###
+#### Destructor ###
 **destructor Destroy; override;**
 Destruye el objeto
 
