@@ -6,7 +6,7 @@ Principalmente pensado para su uso con emuladores y sus ROMs, pero con la versat
 
 A partir de la version 0.8 esta ayuda está siendo reescrita y separada en dos partes
 
-  - [Ayuda técnica sobre el funcionamiento del programa y su desarrollo](Home%20v0.8). Que se encuentra en esta misma wiki.
+  - [Ayuda técnica sobre el funcionamiento del programa y su desarrollo](Home_v0.8). Que se encuentra en esta misma wiki.
   - [Ayuda para el usuario final](https://chixpy.github.io/Emuteca/). Que se encuentra en su propia página web.
 
 ![Imagen de GameManager v0.8](img/curr/GameManager.png)

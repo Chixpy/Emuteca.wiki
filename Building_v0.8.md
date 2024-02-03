@@ -10,7 +10,7 @@ La versión de Lazarus inicialmente fue la 1.8.0RC5, aunque se ha ido actualizan
   - 26 de julio de 2018 se ha actualizado a 1.8.4
   - 14 de enero de 2019 se ha actualizado a 2.0.0RC5
   - 30 de julio de 2020 se ha actualizado a 2.0.10 + FPC 3.2.0
-  - Julio de 2022 se ha actualizado a 2.2.2 (Hubo unos meses con la 2.2.0, pero esta versión tenía problemas al activar las opimizaciones para 64 bits)
+  - Julio de 2022 se ha actualizado a 2.2.2 (Hubo unos meses con la 2.2.0, pero esta versión tenía problemas al activar las optimizaciones para 64 bits)
   - Diciembre de 2023 actualizado a Lazarus 3.0.0
 
 A partir de Lazarus 2.0.10 se tiene el Administrador de Paquetes en Línea donde se pueden obtener directamente los paquetes usados para compilar Emuteca:
@@ -37,4 +37,4 @@ De hecho, **MPlayer**, en enero de 2024 tampoco es necesario porque parece que a
 
 ## Un poco de historia 
 
-Si quieres conocer un poco la historia de todos estos cambios y la motivación visita: [Historia de compilado](Building-History)
+Si quieres conocer un poco la historia de todos estos cambios y la motivación visita: [Historia de compilado](Building_History)

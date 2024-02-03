@@ -1,1 +1,0 @@
-Página movida a https://chixpy.github.io/Emuteca/pages/Change-List.html
