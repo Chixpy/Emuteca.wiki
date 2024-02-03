@@ -1,4 +1,7 @@
-~~~fpc
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
+~~~pascal
 { Compiletime Graphics support }
 unit uPSC_graphics;
 

@@ -1,4 +1,7 @@
-~~~fpc
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
+~~~pascal
   with Cl.AddClassN(nil, 'TObject') do
   begin
     RegisterMethod('constructor Create');

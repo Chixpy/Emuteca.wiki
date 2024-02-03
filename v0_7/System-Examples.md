@@ -1,3 +1,6 @@
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
 Cada sistema es un mundo, y como tal para su emulación se requieren un tratamiento y estructura distinto para cada uno de ellos, lo cuál dificulta la tarea de hacer una generalización sencilla a través de un interfaz para gestionarlos todos como es la intención de Emuteca.
 
 Por poner un ejemplo muy sencillo para que se vea claramente, no es lo mismo: una videoconsola de cartuchos que una recreativa. Aunque básicamente requieren lo mismo (emulador + juegos + a veces BIOS), la organización difiere totalmente. En una videoconsola (de cartuchos) cada juego normalmente es un solo fichero, mientras que en la recreativa cada juego se trata de un conjunto de archivos (cada uno con un tamaño, nombre.ext y CRC32 específico) dentro de una carpeta o zip con un nombre clave para el juego.

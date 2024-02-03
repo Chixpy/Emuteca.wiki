@@ -1,10 +1,13 @@
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
 La unidad PSI_CHXBasic incluye definiciones básicas para usar en Pascal Script que no son incluidas por defecto en el motor.
 
 ## Tipos ##
 
 ### SizeInt ###
 
-```fpc
+```pascal
   {$ifdef CPU64}
     SizeInt: Int64;
   {$endif CPU64}
@@ -20,7 +23,7 @@ Entero con signo de la arquitectura del procesador.
 
 ### SizeUInt ###
 
-```fpc
+```pascal
   {$ifdef CPU64}
     SizeUInt: Int64;
   {$endif CPU64}

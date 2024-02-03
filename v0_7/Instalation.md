@@ -1,3 +1,6 @@
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
 En esta página se describen los procesos de instalación, desinstalación y actualización. Así como los ficheros relacionados con el programa.
 
 ## Instalación

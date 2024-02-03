@@ -1,7 +1,7 @@
 Instrucciones de compilado para las distintas versiones de Emuteca.
 
-  - [Emuteca v0.7 y anteriores](v0_7/Building.md)
-  - [Emuteca v0.8](v0_8/Building.md)
+  - [Emuteca v0.7 y anteriores](v0_7/Building)
+  - [Emuteca v0.8](v0_8/Building)
 
 ## Un poco de historia
 

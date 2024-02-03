@@ -1,4 +1,7 @@
-~~~fpc
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
+~~~pascal
 CL.AddDelphiFunction('Function AnsiStartsText( const ASubText, AText : AnsiString) : Boolean');
  CL.AddDelphiFunction('Function AnsiEndsText( const ASubText, AText : AnsiString) : Boolean');
  CL.AddDelphiFunction('Function AnsiReplaceText( const AText, AFromText, AToText : AnsiString) : AnsiString');

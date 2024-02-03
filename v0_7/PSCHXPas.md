@@ -1,4 +1,7 @@
-~~~fpc
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
+~~~pascal
   // Input and Output
   Sender.AddMethod(Self, @cCHXScriptEngine.WriteLn,
     'procedure WriteLn(const s: String)');

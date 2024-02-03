@@ -8,20 +8,15 @@
 ## Emuteca 0.8
 
   - [Ayuda usuario](https://chixpy.github.io/Emuteca/)
-  - [Ayuda técnica](v0_8/Home.md)
-  - [Herramientas de compilación](v0_8/Building.md)
+  - [Ayuda técnica](v0_8/Home)
+  - [Herramientas de compilación](v0_8/Building)
 
 ## Emuteca 0.7 (y anteriores)
 
-Esta ayuda es obsoleta y desaparecerá:
+Esta ayuda es obsoleta, incompleta y desaparecerá:
 
-  - [Inicio](v0_7/Home.md)
-  - [Manual de usuario](v0_7/Manual.md)
-    - [Instalación](v0_7/Instalation.md)
-    - [Primeros pasos para usar Emuteca](First-Steps.md)
-    - [Las ventanas de los gestores y sus elementos](v0_7/Managers.md)
-    - [Ejemplos de configuración](System-Examples.md)
-  - [Problemas](Problems.md)
-  - [Herramientas de compilación](v0_7/Building.md)
-  - [Ayuda con los script (v0.7)](Scripts.md)
-
+  - [Inicio](v0_7/Home)
+  - [Manual de usuario](v0_7/Manual)
+  - [Problemas](v0_7/Problems)
+  - [Herramientas de compilación](v0_7/Building)
+  - [Ayuda con los script (v0.7)](v0_7/Scripts)

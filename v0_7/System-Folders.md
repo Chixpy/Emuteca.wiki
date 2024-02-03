@@ -1,3 +1,6 @@
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
 _Nota: Esto es para la versión 0.6.X.XX y posteriores, en versiones anteriores la estructura de directorios varía un poco_
 
 _Nota 2: Algunas cosas puede que no sean funcionales en la versión 0.7.X.XX_

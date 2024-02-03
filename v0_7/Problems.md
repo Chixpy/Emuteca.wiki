@@ -1,3 +1,6 @@
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
 ## General
 
 ### Cuando doy a un botón para explorar archivos el cuadro de diálogo de Windows se cuelga

@@ -1,4 +1,7 @@
-~~~fpc
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
+~~~pascal
   s.AddType('TDateTime', btDouble).ExportName := True;
   s.AddDelphiFunction('function EncodeDate(Year, Month, Day: Word): TDateTime;');
   s.AddDelphiFunction('function EncodeTime(Hour, Min, Sec, MSec: Word): TDateTime;');

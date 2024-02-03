@@ -1,6 +1,9 @@
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
 Clase cGameGroup en los scripts
 
-```fpc
+```pascal
   cGameGroup = class
   private
   ...

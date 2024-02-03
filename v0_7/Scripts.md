@@ -1,3 +1,6 @@
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
 Bien, aquí se pretende explicar un poco el funcionamiento de los scripts con los los que poder realizar operaciones con ellos. Estos permiten de forma flexible realizar operaciones con los datos usados por Emuteca.
 
 **ATENCIÓN**: Como todo lenguaje de programación, los scripts pueden ser usados para dañar tanto los datos de Emuteca como el contenido del ordenador en sí. Emuteca no ejerce ningún tipo de control al respecto, es decir si por ejemplo existe una órden que borre todos los archivos esta será ejecutada.
@@ -112,7 +115,7 @@ Además de las palabras reservadas Pascal y lo importado por el propio Pascal Sc
 
 Las más básica, por ejemplo, son `WriteLn` y `ReadLn` para mostrar o preguntar una cadena.
 
-Para una lista de constantes, tipos, variables y funciones comprueba el [Índice de Pascal Script](PSIndex.md).
+Para una lista de constantes, tipos, variables y funciones comprueba el [Índice de Pascal Script](PSIndex).
 
 ## Otras cosas de interés
 

@@ -1,8 +1,11 @@
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
 Clase cGame en los scripts
 
 Simplificando:
 
-```fpc
+```pascal
   cGame = class
   private
   ...
@@ -57,7 +60,7 @@ Antes de nada: Las propiedades se refieren **a la versión** en cuestión.
 
 #### Key
 
-```fpc
+```pascal
 property Key: String;
 ```
 
@@ -298,7 +301,7 @@ Crea un objeto cGame.
 
 Destruye el objeto
 
-```fpc
+```pascal
 procedure ExportData(aFilename: String; ExportMode: boolean);
 procedure ExportDataIni(aIniFile: TCustomIniFile; ExportMode: boolean);
 procedure ImportData(aFilename: String);

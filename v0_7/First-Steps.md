@@ -1,10 +1,13 @@
+> [!warning]
+> Esta ayuda es para la versión 0.7. Está obsoleta e incompleta.
+
 Esta página es una miniguía para cagaprisas que quieren probar el programa de forma rápida, con el mínimo esfuerzo en la configuración para que funcione.
 
 Ahora con vídeo y todo (Emuteca 0.6 y con _Epic Fail_ al final)
 
 [![Emuteca 0.6 example](http://img.youtube.com/vi/KlsoZ65PCU4/0.jpg)](http://www.youtube.com/watch?v=KlsoZ65PCU4)
 
-Si ya tienes [instalado](v0_7/Instalation.md) Emuteca, ejecútalo y... obtienes una ventana fea y vacía con los colores blanco y gris (o los colores que tengas del tema de Windows). Probablemente te haya salido un mensaje indicando cuál sería el primer paso a realizar y que habrás ignorado completamente.
+Si ya tienes [instalado](v0_7/Instalation) Emuteca, ejecútalo y... obtienes una ventana fea y vacía con los colores blanco y gris (o los colores que tengas del tema de Windows). Probablemente te haya salido un mensaje indicando cuál sería el primer paso a realizar y que habrás ignorado completamente.
 
 Así pasemos a realizarlo.
 
@@ -20,7 +23,7 @@ Si el sistema además lo acababas de crear tú, también deberás configurar las
 
 Una vez configurados y marcados uno o varios sistemas, pulsa el botón "Aceptar" y volverás a la pantalla prinicipal.
 
-Si quieres saber para que sirven las demás cosas de este gestor puedes mirar la parte que le corresponde en [el manual](v0_7/Manual.md).
+Si quieres saber para que sirven las demás cosas de este gestor puedes mirar la parte que le corresponde en [el manual](v0_7/Manual).
 
 ## Actualizando la lista de archivos 
 
@@ -40,7 +43,7 @@ Abre el Gestor de Emuladores (F7), si el emulador que vas a usar está en la lis
 
 Una vez marcado y seleccionado vete a la pestaña "Línea de comandos" y busca el ejecutable del emulador. Si lo has añadido nuevo, además debes indicar los parámetros que hay que pasarle a través de la línea de comandos (para saber cuales son deberás consultar la ayuda del propio emulador)
 
-Una vez configurado y marcado uno o más emuladores, pulsa el botón "Aceptar" para volver a la ventana principal. Para obtener más información sobre el resto de campos del Gestor de Emuladores puedes mirar la parte que le corresponde en [el manual](v0_7/Manual.md)
+Una vez configurado y marcado uno o más emuladores, pulsa el botón "Aceptar" para volver a la ventana principal. Para obtener más información sobre el resto de campos del Gestor de Emuladores puedes mirar la parte que le corresponde en [el manual](v0_7/Manual)
 
 Aún falta un pequeño detalle: Indicar al sistema que use el emulador que le corresponde es el emulador recién configurado. Para ello vuelve al Gestor de Sistemas (F6), selecciona el sistema correspondiente y en la pestaña "Emulador" debes elegir en la caja superior el emulador que le corresponda.
 
@@ -54,4 +57,4 @@ Esto también funciona si se hace sobre un grupo o familia en el caso de que só
 
 Y dicho esto... ¡A jugar!
 
-Si quieres más información sobre las ventanas, sus elementos y opciones o como realizar ciertas cosas consulta [el manual](v0_7/Manual.md).
+Si quieres más información sobre las ventanas, sus elementos y opciones o como realizar ciertas cosas consulta [el manual](v0_7/Manual).
