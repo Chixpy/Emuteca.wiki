@@ -1,6 +1,6 @@
-Clase cGameManager en los scripts
+Clase cGameManager en los scripts.
 
-```
+```fpc
 cGameManager = class
   private
   ...
@@ -76,18 +76,18 @@ cGameManager = class
   end;
 ```
 
-## Propiedaddes ##
+## Propiedaddes 
 
-## Métodos ##
+## Métodos
 
-### Constructor ###
-**constructor Create(const aSystemsFile: UTF8String; const aTempFolder:
-UTF8String; const aTempFile: UTF8String);**
+### Constructor
 
-La verdad no debería necesitar crear **otro** gestor de juegos
+`constructor Create(const aSystemsFile: UTF8String; const aTempFolder: UTF8String; const aTempFile: UTF8String);`
 
-## Destructor ##
-**destructor Destroy; override;**
+La verdad no debería necesitar crear **otro** gestor de juegos.
 
-Si no deberías necesitar crear otro gestor de juegos... menos aún destruir el
-gestor ya existente (en la variable GameManager)
+## Destructor
+
+`destructor Destroy; override;`
+
+Si no deberías necesitar crear otro gestor de juegos... menos aún destruir el gestor ya existente (en la variable GameManager).

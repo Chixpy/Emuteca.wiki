@@ -6,90 +6,87 @@ Esta librería contiene bastantes funciones útiles para el manejo de cadenas de
 
 Estas funciones sirven para la búsqueda y sustitución de texto sin distinguir letras mayúsculas y minúsculas. Aunque diferencia letras acentuadas. 
 
-### function AnsiResemblesText(const AText, AOther: string): Boolean; ###
-
-### function AnsiContainsText(const AText, ASubText: string): Boolean; ###
-
-### function AnsiStartsText(const ASubText, AText: string): Boolean; ###
-
-### function AnsiEndsText(const ASubText, AText: string): Boolean; ###
-
-### function AnsiReplaceText(const AText, AFromText, AToText: string): string; ###
-
-### function AnsiMatchText(const AText: string; const AValues: array of string): Boolean; ###
-
-### function AnsiIndexText(const AText: string; const AValues: array of string): Integer; ###
+```fpc
+function AnsiResemblesText(const AText, AOther: string): Boolean; 
+function AnsiContainsText(const AText, ASubText: string): Boolean;
+function AnsiStartsText(const ASubText, AText: string): Boolean;
+function AnsiEndsText(const ASubText, AText: string): Boolean;
+function AnsiReplaceText(const AText, AFromText, AToText: string): string;
+function AnsiMatchText(const AText: string; const AValues: array of string): Boolean;
+function AnsiIndexText(const AText: string; const AValues: array of string): Integer;
+```
 
 ## Búsqueda y sustitución sensible a mayúsculas ##
 
-### function AnsiContainsStr(const AText, ASubText: string): Boolean; ###
-
-### function AnsiStartsStr(const ASubText, AText: string): Boolean; ###
-
-### function AnsiEndsStr(const ASubText, AText: string): Boolean; ###
-
-### function AnsiReplaceStr(const AText, AFromText, AToText: string): string; ###
-
-### function AnsiMatchStr(const AText: string; const AValues: array of string): Boolean; ###
-
-### function AnsiIndexStr(const AText: string; const AValues: array of string): Integer; ###
+```
+function AnsiContainsStr(const AText, ASubText: string): Boolean;
+function AnsiStartsStr(const ASubText, AText: string): Boolean;
+function AnsiEndsStr(const ASubText, AText: string): Boolean;
+function AnsiReplaceStr(const AText, AFromText, AToText: string): string;
+function AnsiMatchStr(const AText: string; const AValues: array of string): Boolean;
+function AnsiIndexStr(const AText: string; const AValues: array of string): Integer;
+```
 
 ---
 
 No importado aún:
 
-'''
+```
 function MatchStr(const AText: UnicodeString; const AValues: array of UnicodeString): Boolean;
 function IndexStr(const AText: UnicodeString; const AValues: array of UnicodeString): Integer;
-'''
+```
 
 ---
 
 ## Miscellaneous ##
 
-### function DupeString(const AText: string; ACount: Integer): string; ###
-  
-### function ReverseString(const AText: string): string; ###
-  
+```fpc
+function DupeString(const AText: string; ACount: Integer): string;
+function ReverseString(const AText: string): string;
+```
+
 ---
 
 No importado aún:
 
-'''
+```fpc
 function AnsiReverseString(const AText: AnsiString): AnsiString;');
-'''
+```
 
 ---
 
-### function StuffString(const AText: string; AStart, ALength: Cardinal; const ASubText: string): string; ###
-  
+```fpc
+function StuffString(const AText: string; AStart, ALength: Cardinal; const ASubText: string): string;
+```
+
 ---
 
 No importado aún:
 
-'''
+```
 function RandomFrom(const AValues: array of string): string;
-'''
+```
 
 ---
 
-### function IfThen(AValue: Boolean; const ATrue: string; const AFalse: string): string; ###
-  
-### function NaturalCompareText (const S1, S2 : string): Integer; ###
+```fpc
+function IfThen(AValue: Boolean; const ATrue: string; const AFalse: string): string;
+function NaturalCompareText (const S1, S2 : string): Integer;
+```
   
 ---
 
 No importado aún:
 
-'''
+```fpc
 function NaturalCompareText(const Str1, Str2: string; const ADecSeparator, AThousandSeparator: Char): Integer;'''
-
----
+```
 
 ## Emulación de Visual Basic ## 
 
 Funciones que simulan el comportamiento de de sus equivalentes en Visual Basic.
 
+```fpc
 CL.AddDelphiFunction(
   'function LeftStr(const AText: string; const ACount: SizeInt): string;');
 CL.AddDelphiFunction(
@@ -352,3 +349,4 @@ CL.AddTypeS('TStringReplaceAlgorithm',
 //  'function StringReplace(const S, OldPattern, NewPattern: unicodestring; Flags: TReplaceFlags): unicodestring;');
 //CL.AddDelphiFunction(
 //  'function StringReplace(const S, OldPattern, NewPattern: widestring; Flags: TReplaceFlags): widestring;');
+```

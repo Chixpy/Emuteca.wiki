@@ -1,4 +1,4 @@
-~~~delphi
+~~~fpc
 { Compiletime Forms support }
 unit uPSC_forms;
 {$I PascalScript.inc}
@@ -267,7 +267,5 @@ end;
 
 // PS_MINIVCL changes by Martijn Laan (mlaan at wintax _dot_ nl)
 
-
 end.
-
 ~~~

@@ -5,7 +5,7 @@ forma rápida y con el mínimo esfuerzo en la configuración para que funcione.
 
 Por tanto se explicará de forma rápida como hacer funcionar y la filosofía de 
 
-## Instalación de Emuteca ##
+## Instalación de Emuteca
 
 Bueno, realmente lo primero que hay que hacer es [descargar Emuteca](https://github.com/Chixpy/Emuteca/releases). 
 
@@ -13,7 +13,7 @@ Una vez descargado la instalación de Emuteca consiste simplemente en descomprim
 
 Para más detalles: [Instalación](v0_8-Installation)
 
-## Gestor de Sistemas ##
+## Gestor de Sistemas
 
 En la primer ejecución (o cuando no haya ningún sistema activo), el primer formulario que se presentará será el Gestor de Sistemas. De esta forma se podrán activar y configurar inicialmente los sistemas que se quieran tener.
 
@@ -21,7 +21,7 @@ De todas formas, se puede cambiar en cualquier momento a través del mencionado 
 
 Así que este formulario activa al menos uno de los sistemas, marcando la casilla correspondiente en el listado de la izquierda. Usaremos como ejemplo "Nintendo - NES". Por el momento, y como ejemplo, no hace falta configurar nada más; los sistema predefinidos ya vienen con el listado de extensiones preconfiguradas.
 
-## Añadir juegos ##
+## Añadir juegos
 
 Una vez está activado al menos un sistema. Lo siguiente sería añadir juegos a sistema seleccionado.
 
@@ -42,8 +42,6 @@ Por suerte, esto se realiza en segundo plano y mientras se pueden hacer otras co
 Por el momento ya tenemos un sistema y un listado de juegos (independientemente de si ya se han importado los datos de los juegos). Falta lo más importante configurar un emulador y asignarlo a un sistema.
 
 Para ello hay que abrir el Gestor de Emuladores, y a al igual que el Gestor de Sistemas, activar los emuladores que se vayan a usar. Además de eso también hay que configurarlos seleccionando la ruta del ejecutable correspondiente. (IMPORTANTE: Recuerda pulsar `Aceptar` para guardar los cambios antes de cambiar de emulador o salir del gestor). Las demás opciones ya vienen preconfiguradas.
-
-
 
 Normalmente, los sistemas ya tienen asignados sus correspondiente emuladores; sino habría que volver al Gestor de Sistemas para seleccionar para cada sistema los emuladores correspondientes.
 

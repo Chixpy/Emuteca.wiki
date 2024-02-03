@@ -1,4 +1,4 @@
-~~~delphi
+~~~fpc
 { Compiletime Graphics support }
 unit uPSC_graphics;
 
@@ -6,9 +6,7 @@ unit uPSC_graphics;
 interface
 uses
   uPSCompiler, uPSUtils;
-
-
-
+  
 procedure SIRegister_Graphics_TypesAndConsts(Cl: TPSPascalCompiler);
 procedure SIRegisterTGRAPHICSOBJECT(Cl: TPSPascalCompiler);
 procedure SIRegisterTFont(Cl: TPSPascalCompiler);

@@ -1,4 +1,4 @@
-~~~delphi
+~~~fpc
 { Compiletime STDCtrls support }
 unit uPSC_stdctrls;
 
@@ -625,11 +625,5 @@ end;
 
 // PS_MINIVCL changes by Martijn Laan (mlaan at wintax _dot_ nl)
 
-
 end.
-
-
-
-
-
 ~~~

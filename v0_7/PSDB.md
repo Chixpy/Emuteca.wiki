@@ -1,4 +1,4 @@
-~~~delphi
+~~~fpc
 { Compiletime DB support }
 Unit uPSC_DB;
 {

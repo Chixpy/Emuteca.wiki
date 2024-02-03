@@ -15,7 +15,7 @@ A partir de la version 0.8 esta ayuda está siendo reescrita y separada en dos p
 
 Ésta es la ayuda que había en la versión 0.7 (y anteriores), que no va a ser actualizada y se mantiene como referencia. Puede que algunas cosas esten obsoletas y no se correspondan tampoco con el avance del desarrollo en dicha versión.
 
-* [Inicio](v0_7/Home.md)
+  - [Inicio](v0_7/Home.md)
 
-![Imagen de GameManager 0.7](img/0_7/GameManager.png)
+![Imagen de GameManager 0.7](v0_7/img/GameManager.png)
 

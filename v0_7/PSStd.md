@@ -1,4 +1,4 @@
-~~~delphi
+~~~fpc
   with Cl.AddClassN(nil, 'TObject') do
   begin
     RegisterMethod('constructor Create');

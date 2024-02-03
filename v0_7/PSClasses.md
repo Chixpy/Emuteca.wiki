@@ -1,4 +1,4 @@
-~~~delphi
+~~~fpc
  with Cl.AddClassN(cl.FindClass('TPersistent'), 'TStrings') do
   begin
     IsAbstract := True;
@@ -210,6 +210,5 @@ With cr do
   cl.AddTypeS('TOperation', '(opInsert, opRemove)');
   cl.AddTypeS('THANDLE', 'Longint');
 
-  cl.AddTypeS('TNotifyEvent', 'procedure (Sender: TObject)');    
-e
+  cl.AddTypeS('TNotifyEvent', 'procedure (Sender: TObject)'); 
 ~~~

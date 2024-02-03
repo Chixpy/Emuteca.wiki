@@ -1,4 +1,4 @@
-~~~delphi
+~~~fpc
 { Compiletime Buttons support }
 unit uPSC_buttons;
 {$I PascalScript.inc}
@@ -60,8 +60,6 @@ begin
   end;
 end;
 
-
-
 procedure SIRegister_Buttons_TypesAndConsts(Cl: TPSPascalCompiler);
 begin
   Cl.AddTypeS('TButtonLayout', '(blGlyphLeft, blGlyphRight, blGlyphTop, blGlyphBottom)');
@@ -80,10 +78,5 @@ end;
 
 // PS_MINIVCL changes by Martijn Laan (mlaan at wintax _dot_ nl)
 
-
 end.
-
-
-
-
 ~~~

@@ -1,4 +1,4 @@
-~~~delphi
+~~~fpc
 { Compiletime Extctrls support }
 unit uPSC_extctrls;
 
@@ -321,9 +321,4 @@ begin
 end;
 
 end.
-
-
-
-
-
 ~~~

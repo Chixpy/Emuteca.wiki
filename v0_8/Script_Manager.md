@@ -6,5 +6,5 @@ Además de todo lo añadido en Emuteca (y CHXPas) están añadidos todos los fic
 
 ## Observaciones ##
 
-* Las instancias de TStringList se realizan con `CreateStringList`. Por alguna razón Pascal Script no importa el constructor.
-* `uses uUnidad;` no funciona pese a haber activado que sea soportado. La alternativa por el momento es usar `{I "uArchivo.pas"}`
+  - Las instancias de TStringList se realizan con `CreateStringList`. Por alguna razón Pascal Script no importa el constructor.
+  - `uses uUnidad;` no funciona pese a haber activado que sea soportado. La alternativa por el momento es usar `{I "uArchivo.pas"}`

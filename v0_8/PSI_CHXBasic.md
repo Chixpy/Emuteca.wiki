@@ -4,7 +4,7 @@ La unidad PSI_CHXBasic incluye definiciones básicas para usar en Pascal Script 
 
 ### SizeInt ###
 
-'''
+```fpc
   {$ifdef CPU64}
     SizeInt: Int64;
   {$endif CPU64}
@@ -14,13 +14,13 @@ La unidad PSI_CHXBasic incluye definiciones básicas para usar en Pascal Script 
   {$ifdef CPU16}
     SizeInt: Integer;
   {$endif CPU32}   
-'''
+```
 
 Entero con signo de la arquitectura del procesador.
 
 ### SizeUInt ###
 
-'''
+```fpc
   {$ifdef CPU64}
     SizeUInt: Int64;
   {$endif CPU64}
@@ -30,6 +30,6 @@ Entero con signo de la arquitectura del procesador.
   {$ifdef CPU16}
     SizeUInt: Word;
   {$endif CPU32}   
-'''
+```
 
 Entero sin signo de la arquitectura del procesador.
