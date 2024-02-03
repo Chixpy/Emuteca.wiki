@@ -1,13 +1,13 @@
 Esta es la página principal de la ayuda para Emuteca v0.8 ([Ver otras versiones](Home)).
 
-![Emuteca 0.8: Game Manager](img/v0_8/GameManager.png)
+![Emuteca 0.8: Game Manager](img/curr/GameManager.png)
 
 En principio esto está un poco precario, pero para comenzar a navegar puedes usar los siguientes enlaces:
 
-  - [Instrucciones de compilación](v0.8%20-%20Building.md)
+  - [Instrucciones de compilación](Building%20v0.8)
   - [Ayuda usuario](https://chixpy.github.io/Emuteca/)
-  - [Instalación](v0.8%20-%20Instalation.md)
-  - [Primeros pasos](v0.8%20-%20First-Steps-1.md)
+  - [Instalación](Instalation)
+  - [Primeros pasos](First-Steps)
   - [Configuración de sistemas](v0_8-System-Configs)
 
 Otras páginas comunes a todas las versiones:
