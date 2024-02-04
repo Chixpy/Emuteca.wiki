@@ -4,19 +4,19 @@ Esta es la página principal de la ayuda para Emuteca v0.8 y versiones posterior
 
 En principio esto está un poco precario, pero para comenzar a navegar puedes usar los siguientes enlaces:
 
-Para el usuario, si ha llegado aquí por equivocación:
+Para el usuario, si ha llegado aquí por equivocación, aquí los enlaces más importantes a la página web de Emuteca que es dónde se encuentra su documentación:
 
   - [Ayuda usuario en su página web](https://chixpy.github.io/Emuteca/).
   - [Capturas de pantalla](https://chixpy.github.io/Emuteca/pages/Screenshots).
   - [Lista de cambios](https://chixpy.github.io/Emuteca/pages/Change-List.html).
-  - [Primeros pasos](First_Steps) <-- Para pasar a la web.
-  - [Configuración de sistemas](v0_8-System-Configs).
+  - [Primeros pasos](First_Steps): Aún no ha sido pasado a la web.
+  - [Configuración de sistemas](https://chixpy.github.io/Emuteca/pages/Systems.html).
+  - [Preguntas frecuentes](https://chixpy.github.io/Emuteca/pages/FAQ.html).
 
-Cosas más técnicas:
+En esta wiki se encuentran las cosas más técnicas y documentación de los Scripts :
 
   - [Instrucciones de compilación](Building_v0.8).
   - [Instalación](Installation).
   - [Lista de líneas de comando para emuladores](Command_Lines).
   - [Historia de compilado](Building_History).
-  - [Preguntas frecuentes](FAQ).
   - [Cosas por hacer](ToDo).
